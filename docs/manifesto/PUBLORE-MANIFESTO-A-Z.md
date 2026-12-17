@@ -16,7 +16,7 @@ Content is a first-class asset, not a by-product of a tool. PUBLORE treats docum
 
 ## B - Boundaries that protect
 
-PUBLORE has clear system boundaries. It owns publishing, editorial workflows, publication data, content structures, and document transformation. Identity, authentication, roles, permissions, billing, and commercial administration belong to MavenMeeM Admin. Research-intelligence belongs to AcademyOS. Boundaries prevent coupling, confusion, and accidental authority drift.
+PUBLORE has clear system boundaries. It owns publishing, editorial workflows, publication data, content structures, and document transformation. Identity, authentication, roles, permissions, billing, and commercial administration belong to External Identity and Commercial Platform. Research-intelligence belongs to Optional Research Intelligence Service. Boundaries prevent coupling, confusion, and accidental authority drift.
 
 ## C - Canonical content model
 
@@ -36,7 +36,7 @@ PDF, HTML, EPUB, DOCX, XML, Markdown, JSON, and future formats are projections o
 
 ## G - Governance by design
 
-Governance is not an afterthought. Roles, permissions, audit trails, retention, review rules, and policy checks are part of the product design, subject to the MavenMeeM Admin boundary for identity and commercial authority.
+Governance is not an afterthought. Roles, permissions, audit trails, retention, review rules, and policy checks are part of the product design, subject to the External Identity and Commercial Platform boundary for identity and commercial authority.
 
 ## H - Human and machine readability
 
