@@ -86,7 +86,7 @@ Checks:
 - Reporting, abuse prevention, moderation and appeals exist.
 - Notifications respect preferences and disclosure controls.
 
-**Initial assessment:** Publishing and workflow coverage is defined. Trust/safety and notification modules have been added as architecture recommendations. Detailed policies and abuse threat models remain open.
+**Initial assessment:** Publishing and workflow coverage is defined. Trust/safety, notification, forms/data capture and community/audience modules are now included in the structural tree and module catalogue. Detailed policies, form data classification, community moderation and abuse threat models remain open.
 
 **Status:** Pass with open design work.
 
@@ -171,7 +171,7 @@ Checks:
 - Changes include compatibility and migration analysis.
 - Public/private publication review is mandatory.
 
-**Initial assessment:** Traceability structure is defined across architecture, requirements, features and roadmap. The notifications and trust/safety modules have been added to the structural tree and traceability matrix. Other P1 gaps remain open.
+**Initial assessment:** Traceability structure is defined across architecture, requirements, features and roadmap. The notifications, trust/safety, forms and community modules have been added to the structural tree and traceability matrix. Other P1 gaps remain open.
 
 **Status:** Pass with required tree reconciliation.
 
