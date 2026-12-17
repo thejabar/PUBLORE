@@ -25,6 +25,11 @@ Academic and open publishing are important initial use cases, not limits on the 
 - **Publishing:** articles, blogs, research outputs, journals, books, educational resources, technical content and organisational publications.
 - **Editorial workflows:** drafting, review, approval, release, correction, retraction and version history.
 - **Knowledge management:** classification, search, discovery, relationships, provenance and content lifecycle management.
+- **Workspace and portfolio management:** tenant-aware organisational workspaces, projects, cases, programmes and controlled cross-workspace sharing.
+- **Migration and portability:** source inventory, dry-run migration, reconciliation, resumable transfers and complete content exit packages.
+- **Trust, safety and community:** moderation, reporting, appeals, comments, audience engagement and preference-controlled notifications.
+- **Structured data capture:** configurable forms, submissions, validation, consent and workflow routing.
+- **Controlled disclosure:** verified redaction and sanitisation of hidden content, metadata and derived outputs.
 - **Industry adaptability:** configurable domain packs for sector-specific document types, terminology, workflows, validation and output profiles.
 - **Organisational deployment:** configurable SaaS, dedicated, private-cloud, hybrid or self-hosted models where supported by future architecture and operational requirements.
 - **Interoperability:** documented APIs, portable content representations and evaluated open standards.
