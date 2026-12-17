@@ -214,7 +214,33 @@ The catalogue records proposed requirements, not a claim that they have been imp
 | OPS-009 | P2 | Upgrade compatibility shall be tested for core schemas, domain packs and transformation adapters. |
 | OPS-010 | P3 | Restricted-network and air-gapped deployment profiles may be supported after operational assessment. |
 
-## 14. Acceptance evidence
+## 14. Notifications and communication requirements
+
+| ID | Priority | Requirement |
+|---|---|---|
+| COM-001 | P1 | Workflow and publication events shall use a central notification orchestration contract rather than sending ad hoc messages from domain modules. |
+| COM-002 | P1 | Users shall be able to manage channel preferences and permitted notification categories. |
+| COM-003 | P1 | Notification delivery shall support retry, deduplication, delivery status and failure reporting. |
+| COM-004 | P1 | Notifications shall respect consent, quiet hours, locale and tenant policy where applicable. |
+| COM-005 | P0 | Sensitive or restricted content shall not be disclosed in notification subjects, previews or payloads unless the recipient/channel is authorised. |
+| COM-006 | P2 | Templates shall be versioned and localisable, with preview and approval controls. |
+| COM-007 | P2 | Delivery adapters shall be replaceable and shall not make a specific messaging provider mandatory. |
+
+## 15. Trust, safety and moderation requirements
+
+| ID | Priority | Requirement |
+|---|---|---|
+| TRU-001 | P0 | Public content and accounts shall have a report and escalation path. |
+| TRU-002 | P1 | Moderation actions shall be attributable, reasoned, time-stamped and auditable. |
+| TRU-003 | P1 | The platform shall support spam, abuse and automated traffic controls proportionate to risk. |
+| TRU-004 | P1 | Moderation policy shall be versioned and configurable by publication/domain within core safety limits. |
+| TRU-005 | P1 | Users shall have an appeal or review path for significant restrictions where applicable. |
+| TRU-006 | P1 | Moderation queues shall support assignment, prioritisation, evidence and escalation. |
+| TRU-007 | P1 | Automated moderation signals shall be distinguishable from human decisions; high-impact actions require a defined review policy. |
+| TRU-008 | P2 | The system shall support transparency reporting and aggregate moderation metrics without exposing reporters or private cases. |
+| TRU-009 | P2 | Coordinated abuse, repeat violations and ban evasion signals may be recorded with privacy and proportionality controls. |
+
+## 16. Acceptance evidence
 
 No requirement is Verified without evidence. Evidence may include:
 
