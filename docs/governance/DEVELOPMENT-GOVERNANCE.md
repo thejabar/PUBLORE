@@ -14,7 +14,7 @@ Define how decisions are made, how work is reviewed, and how the foundation phas
 2. **Boundaries are explicit.** Ownership and integration rules are documented, not implied.
 3. **Evidence over assumption.** External claims are sourced; unknowns are labeled.
 4. **Small, traceable changes.** Every material change can be reviewed and understood.
-5. **Independence by design.** PUBLORE must remain usable for ordinary publishing without AcademyOS.
+5. **Independence by design.** PUBLORE must remain usable for ordinary publishing without Optional Research Intelligence Service.
 
 ## Roles (foundation phase)
 
@@ -30,7 +30,7 @@ In the current phase, an agent may draft documentation but must follow this gove
 
 - **Reversible documentation decisions** (wording, structure, clarifications): make the change and record it in commit/decision log when material.
 - **Material decisions** (scope, boundaries, ownership, licensing, technology commitments, integration contracts): record in `docs/governance/DECISION-LOG.md` with status, rationale, and consequences.
-- **Boundary changes** (MavenMeeM Admin / AcademyOS / PUBLORE ownership): require explicit owner approval and a decision-log entry before being treated as effective.
+- **Boundary changes** (External Identity and Commercial Platform / Optional Research Intelligence Service / PUBLORE ownership): require explicit owner approval and a decision-log entry before being treated as effective.
 
 ## Decision log rules
 
@@ -74,7 +74,7 @@ Foundation work must pass:
 - Tables/lists for requirements and boundaries.
 - Assumptions, facts, and open questions labeled.
 - No secrets, credentials, or private data.
-- No unverified claims about MavenMeeM Admin or AcademyOS internals.
+- No unverified claims about External Identity and Commercial Platform or Optional Research Intelligence Service internals.
 
 ## Security and privacy handling (documentation phase)
 
@@ -93,6 +93,6 @@ Stop and escalate (record as open question/decision) when:
 - A request requires implementation.
 - A request conflicts with product boundaries.
 - A request requires access to another system's internal DB.
-- A request requires guessing about MavenMeeM Admin or AcademyOS internals.
+- A request requires guessing about External Identity and Commercial Platform or Optional Research Intelligence Service internals.
 - A destructive git operation is requested.
 
