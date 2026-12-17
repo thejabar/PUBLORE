@@ -48,10 +48,12 @@ Every module must publish:
 | OPS-000 | Platform Security and Operations | Tenant context, authorisation enforcement, jobs, configuration, backup, upgrades and incident controls | All module contracts | Unowned business rules |
 | COM-000 | Notifications and Communication | In-app/email/push/SMS adapter orchestration, templates, user preferences and delivery status | WFL events, AUT references, EXT | Sending restricted content to an unapproved channel |
 | TRU-000 | Trust, Safety and Moderation | Reports, spam/abuse detection, moderation queues, sanctions, appeals and safety signals | PUB, AUT, WFL, RGT, OBS | Unreviewable automated moderation decisions |
+| FRM-000 | Forms and Data Capture | Versioned form definitions, field schemas, submissions, validation, consent and workflow routing | CORE, WFL, RGT, TRU | Unbounded storage of sensitive data or legal-basis determinations |
+| CMM-000 | Community and Audience | Follows, comments, reactions, reading lists, discussion spaces and membership references | PUB, AUT references, TRU, COM, KNO | Payment ledgers, identity credentials or unmoderated public access |
 | WKS-000 | Workspace and Portfolio | Workspace/project/case/portfolio containers, content scope and collaboration context | CORE, WFL, AUT references, OPS | Authentication credentials or external identity source of truth |
 | MIG-000 | Migration and Portability | Source inventory, dry-runs, mapping rehearsal, resumable jobs, reconciliation and exit packages | ING, TRN, CORE, RGT | Destructive source-system changes without separate authorisation |
 
-COM-000 and TRU-000 are additional modules recommended by the architecture review. They must be added to the Platform Structural Tree before implementation planning is frozen.
+COM-000, TRU-000, FRM-000, CMM-000, WKS-000 and MIG-000 are represented in the Platform Structural Tree. Their inclusion in this catalogue does not authorise implementation.
 
 ## 3. Module interaction rules
 
