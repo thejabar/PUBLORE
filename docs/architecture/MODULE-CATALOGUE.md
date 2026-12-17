@@ -43,7 +43,7 @@ Every module must publish:
 | DOM-000 | Domain Pack Manager | Pack manifests, compatibility, schemas, vocabularies, workflows and lifecycle | CORE, WFL, VAL | Unreviewed executable pack code |
 | INT-000 | AI and Intelligence | Optional model adapters, evaluation, suggestions and AI provenance | Integration gateway, CORE references | Silent authoritative edits |
 | EXT-000 | Integration and Exchange | API, webhooks, identity, identifier, LMS, enterprise and repository adapters | Contracts, policy, audit | Direct foreign database access |
-| RGT-000 | Rights, Privacy and Records | Copyright, licence, consent, embargo, retention, legal hold and privacy workflows | CORE, WFL, OPS | Legal interpretation without qualified review |
+| RGT-000 | Rights, Privacy and Records | Copyright, licence, consent, embargo, retention, legal hold, privacy, secure redaction policy and controlled disclosure | CORE, WFL, OPS, TRN, VAL, PUB, DAM | Legal interpretation without qualified review or redaction that only overlays visible content |
 | OBS-000 | Analytics and Observability | Publication, workflow, operational and usage metrics | Events, authorised projections | Access-control authority |
 | OPS-000 | Platform Security and Operations | Tenant context, authorisation enforcement, jobs, configuration, backup, upgrades and incident controls | All module contracts | Unowned business rules |
 | COM-000 | Notifications and Communication | In-app/email/push/SMS adapter orchestration, templates, user preferences and delivery status | WFL events, AUT references, EXT | Sending restricted content to an unapproved channel |
