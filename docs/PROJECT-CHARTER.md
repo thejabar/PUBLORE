@@ -78,6 +78,11 @@ The foundation milestone is complete when the following exist, are internally co
 - Research landscape
 - Repository description
 - AGENTS.md and .gitignore
+- Master architecture, platform structural tree, module catalogue and A-Z architecture invariants
+- Master requirements catalogue, universal feature catalogue and traceability matrix
+- Global domain pack catalogue, lifecycle/workflow and internationalisation/accessibility specifications
+- Standards adoption matrix and architecture decision register
+- Master implementation plan and architecture design reviews
 - Ten completeness reviews and consolidated gap analysis with resolved dispositions
 
 ## Success criteria
