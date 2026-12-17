@@ -199,6 +199,7 @@ IDs are stable traceability identifiers. Do not rename an ID merely because a fo
     |   +-- RGT-050 Legal hold and preservation locks
     |   +-- RGT-060 Privacy requests and data subject workflows
     |   +-- RGT-070 Data classification and residency profile
+    |   +-- RGT-080 Secure redaction and controlled disclosure
     |
     +-- 17 ANALYTICS AND OBSERVABILITY (OBS-000)
     |   +-- OBS-010 Content and publication analytics
@@ -255,6 +256,25 @@ IDs are stable traceability identifiers. Do not rename an ID merely because a fo
         +-- CMM-050 Community spaces and discussion threads
         +-- CMM-060 Moderation and reporting integration
         +-- CMM-070 Engagement preferences and notifications
+    |
+    +-- 23 WORKSPACE, PROJECT AND PORTFOLIO (WKS-000)
+    |   +-- WKS-010 Tenant/organisation workspace hierarchy references
+    |   +-- WKS-020 Project, case, programme and engagement spaces
+    |   +-- WKS-030 Workspace templates and configuration
+    |   +-- WKS-040 Content, asset and workflow scoping
+    |   +-- WKS-050 Team and external collaborator references
+    |   +-- WKS-060 Cross-workspace sharing and transfer
+    |   +-- WKS-070 Workspace lifecycle, archive and closure
+    |
+    +-- 24 MIGRATION AND PORTABILITY (MIG-000)
+        +-- MIG-010 Source inventory and discovery
+        +-- MIG-020 Mapping rehearsal and dry-run
+        +-- MIG-030 Batch import/export orchestration
+        +-- MIG-040 Checksum and fixity verification
+        +-- MIG-050 Reconciliation and exception reporting
+        +-- MIG-060 Resumable/idempotent migration jobs
+        +-- MIG-070 Cutover, rollback and source preservation
+        +-- MIG-080 Complete content exit and portability package
 
 ## 3. Logical dependency tree
 
@@ -341,7 +361,9 @@ The following is the intended structure when implementation is separately author
     |   +-- notifications/               (COM-000)
         |   +-- trust-safety-moderation/     (TRU-000)
     |   +-- forms-data-capture/          (FRM-000)
-    |   +-- community-audience/          (CMM-000)
+        |   +-- community-audience/          (CMM-000)
+    |   +-- workspace-portfolio/         (WKS-000)
+    |   +-- migration-portability/       (MIG-000)
     |   +-- domain-packs/                (DOM-000)
     |   +-- intelligence/                (INT-000)
     |   +-- rights-records/              (RGT-000)
@@ -451,6 +473,9 @@ Each test uses a stable identifier:
 - MIG-xxxx: migration test.
 - MOD-xxxx: moderation and appeal test.
 - NOT-xxxx: notification and delivery test.
+- WKS-xxxx: workspace hierarchy and sharing test.
+- MIG-xxxx: migration, portability and reconciliation test.
+- RED-xxxx: redaction and disclosure verification test.
 - FRM-xxxx: form definition and data capture test.
 - CMM-xxxx: community and audience capability test.
 - UAT-xxxx: user acceptance test.
