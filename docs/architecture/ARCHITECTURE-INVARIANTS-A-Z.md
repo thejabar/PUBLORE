@@ -22,32 +22,32 @@ A proposal is not complete merely because it mentions an A–Z topic. It must sh
 
 | Letter | Manifesto principle | Architecture invariant | Primary modules | Requirement family | Verification |
 |---|---|---|---|---|---|
-| A | Authority of content | Every content object, revision, asset and release has a stable identity, owner and authoritative record. | CORE, PUB, DAM, RGT | ARC-A / DAT-A | Identity/ownership tests; orphan detection |
-| B | Boundaries that protect | Bounded contexts have explicit data ownership and communicate only through contracts. | All contexts, EXT, OPS | ARC-B / INT-B | Dependency graph and contract tests |
-| C | Canonical content model | Meaning, structure, metadata, presentation hints and relationships are represented separately. | CORE | DAT-C | Schema and semantic round-trip tests |
-| D | Domain packs | Industry variation is delivered through versioned, declarative, layered configuration. | DOM, CORE, WFL, VAL | DOM-D | Pack conformance and compatibility tests |
-| E | Editorial integrity | Editorial states, decisions, reviewer activity and publication approval are auditable and attributable. | EDT, WFL, PUB, AUD | WFL-E | Workflow transition and separation-of-duty tests |
-| F | Formats are outputs, not prisons | Import/export adapters map between formats and the canonical model; no output format owns source meaning. | ING, TRN, CORE | TRN-F | Multi-format round-trip/fidelity tests |
-| G | Governance by design | Policies, permissions, retention, rights, audit and review controls are enforced at domain boundaries. | WFL, RGT, OPS, AUD | GOV-G | Policy, audit and retention tests |
-| H | Human and machine readability | Content is semantically structured, accessible and machine-processable, with language and modality information. | CORE, VAL, EXP, DAM | ACC-H / DAT-H | Accessibility and parser tests |
-| I | Interoperability | External exchange is contract-based, versioned, minimal, authenticated and recoverable. | EXT, TRN, CORE | INT-I | Contract, replay and compatibility tests |
-| J | Journeys, not just files | Lifecycle state and transitions are modelled independently from binary artefacts. | WFL, PUB, CORE, EDT | LIF-J | Lifecycle acceptance tests |
-| K | Knowledge that compounds | Content relationships and discovery are first-class, permission-aware and provenance-bearing. | KNO, CORE, OBS | KNO-K | Relationship integrity and search isolation tests |
-| L | Longevity | Content, metadata, rights and provenance can be exported and preserved independently of a specific UI or vendor. | CORE, TRN, DAM, RGT | POR-L | Full export/import and preservation tests |
-| M | Modularity | Modules expose stable contracts and can evolve independently within compatibility rules. | All modules | ARC-M | Dependency, contract and architecture fitness tests |
-| N | No lock-in by design | Documented export packages include content, metadata, assets, links, versions and provenance. | CORE, TRN, PUB | POR-N | Exit/export completeness tests |
-| O | Open standards first | Standards are adopted selectively through a documented fit, version and conformance decision. | TRN, EXT, DOM | STD-O | Standards-specific validation suites |
-| P | Publishing with purpose | A release binds an approved revision to metadata, policy, channel and output artefacts. | PUB, WFL, CORE | PUB-P | Immutable release consistency tests |
-| Q | Quality you can verify | Validation results, warnings, accessibility and fidelity evidence are reproducible and inspectable. | VAL, TRN, OBS | QUA-Q | Deterministic fixtures and evidence tests |
-| R | Reuse without chaos | Reusable content has explicit references, dependency tracking, variants and impact analysis. | CORE, CNT, KNO | REU-R | Reuse, dependency and update tests |
-| S | Security and privacy | Every operation applies least privilege, tenant isolation, data classification and auditable access. | OPS, RGT, EXT, all domains | SEC-S | Security and tenant isolation suites |
-| T | Transformation as a core capability | Transformations are versioned, reproducible jobs with visible inputs, outputs and loss reports. | ING, TRN, VAL, CORE | TRN-T | Replay and fidelity tests |
-| U | Universal, not generic | Domain-specific semantics are explicit and extensible without corrupting the universal core. | DOM, CORE, WFL, VAL | DOM-U | Independent domain-pack conformance |
-| V | Versioning with honesty | Drafts, branches, released snapshots, corrections, retractions and derivatives are distinct states/records. | CORE, PUB, EDT, AUD | VER-V | Revision graph and release immutability tests |
-| W | Workflow that fits reality | Workflows support parallel tasks, returns, exceptions, deadlines, delegation and version-pinned instances. | WFL, EDT, PUB | WFL-W | Concurrency and exception-path tests |
-| X | eXchange through contracts | Every integration declares data owner, scope, version, trust, idempotency, retry and failure behaviour. | EXT, CORE, OPS | INT-X | Contract and resilience tests |
-| Y | Yield for every audience | Product experiences and operational profiles scale from individual use to governed organisations without feature confusion. | EXP, OPS, OBS, DOM | UX-Y / OPS-Y | Role-based usability and deployment tests |
-| Z | Zeal for clarity | The product has clear language, status labels, explainable errors, documented decisions and traceable outputs. | EXP, VAL, OBS, GOV | UX-Z / QUA-Z | Usability, documentation and error-quality review |
+| A | Authority of content | Every content object, revision, asset and release has a stable identity, owner and authoritative record. | CORE, PUB, DAM, RGT | DAT-001, DAT-002, GOV-002 | Identity/ownership tests; orphan detection |
+| B | Boundaries that protect | Bounded contexts have explicit data ownership and communicate only through contracts. | All contexts, EXT, OPS | INT-001, INT-002, SEC-002 | Dependency graph and contract tests |
+| C | Canonical content model | Meaning, structure, metadata, presentation hints and relationships are represented separately. | CORE | DAT-003 to DAT-005 | Schema and semantic round-trip tests |
+| D | Domain packs | Industry variation is delivered through versioned, declarative, layered configuration. | DOM, CORE, WFL, VAL | DOM-001 to DOM-009 | Pack conformance and compatibility tests |
+| E | Editorial integrity | Editorial states, decisions, reviewer activity and publication approval are auditable and attributable. | EDT, WFL, PUB, AUD | PUB-007 to PUB-010, WFL-003, WFL-004, TRU-002, TRU-006 | Workflow transition and separation-of-duty tests |
+| F | Formats are outputs, not prisons | Import/export adapters map between formats and the canonical model; no output format owns source meaning. | ING, TRN, CORE | TRN-001 to TRN-009 | Multi-format round-trip/fidelity tests |
+| G | Governance by design | Policies, permissions, retention, rights, audit and review controls are enforced at domain boundaries. | WFL, RGT, OPS, AUD | GOV-001 to GOV-007, WFL-001, WFL-002 | Policy, audit and retention tests |
+| H | Human and machine readability | Content is semantically structured, accessible and machine-processable, with language and modality information. | CORE, VAL, EXP, DAM | DAT-006, I18N-001 to I18N-005 | Accessibility and parser tests |
+| I | Interoperability | External exchange is contract-based, versioned, minimal, authenticated and recoverable. | EXT, TRN, CORE | INT-001 to INT-009 | Contract, replay and compatibility tests |
+| J | Journeys, not just files | Lifecycle state and transitions are modelled independently from binary artefacts. | WFL, PUB, CORE, EDT | PUB-001 to PUB-004, WFL-001 to WFL-003 | Lifecycle acceptance tests |
+| K | Knowledge that compounds | Content relationships and discovery are first-class, permission-aware and provenance-bearing. | KNO, CORE, OBS | KNO-001 to KNO-006 | Relationship integrity and search isolation tests |
+| L | Longevity | Content, metadata, rights and provenance can be exported and preserved independently of a specific UI or vendor. | CORE, TRN, DAM, RGT | DAT-010, GOV-004, GOV-005, OPS-004 | Full export/import and preservation tests |
+| M | Modularity | Modules expose stable contracts and can evolve independently within compatibility rules. | All modules | DOM-005, DOM-008, INT-001 | Dependency, contract and architecture fitness tests |
+| N | No lock-in by design | Documented export packages include content, metadata, assets, links, versions and provenance. | CORE, TRN, PUB | DAT-010, INT-006, TRN-003 | Exit/export completeness tests |
+| O | Open standards first | Standards are adopted selectively through a documented fit, version and conformance decision. | TRN, EXT, DOM | INT-003, INT-007, INT-008, TRN-010 | Standards-specific validation suites |
+| P | Publishing with purpose | A release binds an approved revision to metadata, policy, channel and output artefacts. | PUB, WFL, CORE | PUB-001 to PUB-013 | Immutable release consistency tests |
+| Q | Quality you can verify | Validation results, warnings, accessibility and fidelity evidence are reproducible and inspectable. | VAL, TRN, OBS | TRN-003, TRN-004, TRN-009, OPS-001 | Deterministic fixtures and evidence tests |
+| R | Reuse without chaos | Reusable content has explicit references, dependency tracking, variants and impact analysis. | CORE, CNT, KNO | DAT-008, DAT-011 | Reuse, dependency and update tests |
+| S | Security and privacy | Every operation applies least privilege, tenant isolation, data classification and auditable access. | OPS, RGT, EXT, all domains | SEC-001 to SEC-012, GOV-003 to GOV-005, COM-005, TRU-001 to TRU-009 | Security and tenant isolation suites |
+| T | Transformation as a core capability | Transformations are versioned, reproducible jobs with visible inputs, outputs and loss reports. | ING, TRN, VAL, CORE | TRN-001 to TRN-014 | Replay and fidelity tests |
+| U | Universal, not generic | Domain-specific semantics are explicit and extensible without corrupting the universal core. | DOM, CORE, WFL, VAL | DOM-001 to DOM-009, FR-001, FR-002 | Independent domain-pack conformance |
+| V | Versioning with honesty | Drafts, branches, released snapshots, corrections, retractions and derivatives are distinct states/records. | CORE, PUB, EDT, AUD | DAT-002, PUB-002, PUB-010 | Revision graph and release immutability tests |
+| W | Workflow that fits reality | Workflows support parallel tasks, returns, exceptions, deadlines, delegation and version-pinned instances. | WFL, EDT, PUB | WFL-001 to WFL-005, COM-001 to COM-007 | Concurrency and exception-path tests |
+| X | eXchange through contracts | Every integration declares data owner, scope, version, trust, idempotency, retry and failure behaviour. | EXT, CORE, OPS | INT-001 to INT-009 | Contract and resilience tests |
+| Y | Yield for every audience | Product experiences and operational profiles scale from individual use to governed organisations without feature confusion. | EXP, OPS, OBS, DOM | FR-001, FR-008, FR-011, OPS-007 to OPS-010 | Role-based usability and deployment tests |
+| Z | Zeal for clarity | The product has clear language, status labels, explainable errors, documented decisions and traceable outputs. | EXP, VAL, OBS, GOV | GOV-001, OPS-001 to OPS-003, TRN-009, COM-003, TRU-002 | Usability, documentation and error-quality review |
 
 ## 3. Non-negotiable architecture constraints
 
