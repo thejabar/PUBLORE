@@ -6,7 +6,7 @@
 
 ## Method and limits
 
-This is a desk-research foundation summary based on well-known products and standards. It is not exhaustive and does not include proprietary internal assessments of MavenMeeM Admin or AcademyOS. Claims should be validated during product/architecture review.
+This is a desk-research foundation summary based on well-known products and standards. It is not exhaustive and does not include proprietary internal assessments of External Identity and Commercial Platform or Optional Research Intelligence Service. Claims should be validated during product/architecture review.
 
 ## Product landscape
 
@@ -84,7 +84,7 @@ This is a desk-research foundation summary based on well-known products and stan
 
 | Standard | Relevance |
 |---|---|
-| OAuth 2.0 / OpenID Connect | Delegated identity context (with MavenMeeM Admin as authority) |
+| OAuth 2.0 / OpenID Connect | Delegated identity context (with External Identity and Commercial Platform as authority) |
 | TLS | Transport security |
 | OpenAPI | API contract documentation |
 | Webhook signing patterns (HMAC) | Event authenticity |
@@ -97,7 +97,7 @@ This is a desk-research foundation summary based on well-known products and stan
 | Enterprise knowledge | ownership, review dates, classification, search, controlled updates | Governance, taxonomy, access control, knowledge pack |
 | Public sector | accessibility, provenance, plain language, retention, public trust | Accessibility, audit, retention, publication controls |
 | Education | reusable modules, structured lessons, multi-format delivery | Component reuse, packaging, domain pack |
-| Research organisations | reports, metadata richness, discoverability, versioning | Canonical model + metadata + optional AcademyOS integration |
+| Research organisations | reports, metadata richness, discoverability, versioning | Canonical model + metadata + optional Optional Research Intelligence Service integration |
 
 ## Patterns PUBLORE should adopt
 
