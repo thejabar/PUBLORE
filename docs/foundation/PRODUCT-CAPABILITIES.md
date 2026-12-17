@@ -88,7 +88,7 @@ All intelligence features are optional and must not be required for ordinary pub
 | Integration configuration | Configure approved external interfaces | Later |
 | Audit and reporting | Operational and governance reports | Later |
 
-Identity/role/permission/billing administration is owned by MavenMeeM Admin. PUBLORE consumes authorised context.
+Identity/role/permission/billing administration is owned by External Identity and Commercial Platform. PUBLORE consumes authorised context.
 
 ## Domain-specific capability overlays
 
@@ -119,7 +119,7 @@ Identity/role/permission/billing administration is owned by MavenMeeM Admin. PUB
 
 ## Capability boundaries (must remain true)
 
-| Capability | PUBLORE | MavenMeeM Admin | AcademyOS |
+| Capability | PUBLORE | External Identity and Commercial Platform | Optional Research Intelligence Service |
 |---|---|---|---|
 | Content authoring/editing | Yes | No | No |
 | Editorial workflow | Yes | No | No |
@@ -138,7 +138,7 @@ The first approved implementation should deliver only:
 2. Import/export for Markdown + DOCX + HTML + JSON (and PDF export).
 3. Basic editorial workflow (draft/review/approve/publish).
 4. Basic web publication package and metadata.
-5. Audit trail and permission checks via MavenMeeM interface contract (or a defined stub contract).
+5. Audit trail and permission checks via external platform interface contract (or a defined stub contract).
 6. One domain pack (recommended: Academic & Open Publishing) plus one non-academic profile proof (Enterprise Knowledge) at schema level.
 
 This is a recommendation, not approval.
