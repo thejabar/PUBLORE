@@ -10,7 +10,7 @@ This directive tells agents how to start work in the PUBLORE repository safely a
 
 ## Required startup sequence
 
-1. **Inspect the local directory.** Confirm you are in `D:\PUBLORE` and understand what files exist.
+1. **Inspect the local directory.** Confirm you are in the approved local workspace and understand what files exist.
 2. **Inspect Git state.** Run `git status`, `git branch -a`, `git remote -v`, and `git log --oneline -5`.
 3. **Verify origin.** Confirm `origin` points to `https://github.com/thejabar/PUBLORE.git`.
 4. **Preserve existing work.** Do not delete or overwrite unfamiliar files without investigation. Preserve `README.md`.
@@ -20,7 +20,7 @@ This directive tells agents how to start work in the PUBLORE repository safely a
 ## Hard rules
 
 - Do not begin software implementation.
-- Do not modify MavenMeeM Admin or AcademyOS.
+- Do not modify External Identity and Commercial Platform or Optional Research Intelligence Service.
 - Do not access any other system's internal database.
 - Do not force-push.
 - Do not install or modify global tooling during the initial foundation phase.
@@ -48,7 +48,7 @@ Before committing foundation work:
 ## When blocked
 
 - If the task requires implementation, stop and record the boundary.
-- If the task requires access to MavenMeeM Admin or AcademyOS internals, record it as an assumption/open question; do not guess.
+- If the task requires access to External Identity and Commercial Platform or Optional Research Intelligence Service internals, record it as an assumption/open question; do not guess.
 - If a destructive action seems necessary, stop and confirm.
 
 ## Expected output of the foundation phase
