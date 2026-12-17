@@ -4,6 +4,10 @@
 - **Last updated:** 2026-12-17
 - **Purpose:** Map PUBLORE capabilities by domain and phase.
 
+## Relationship to detailed architecture
+
+This document is the original high-level capability map. The expanded architecture, stable module IDs, testable requirements and complete feature inventory are maintained in the [Master Architecture](../architecture/MASTER-ARCHITECTURE.md), [Module Catalogue](../architecture/MODULE-CATALOGUE.md), [Universal Feature Catalogue](../specifications/UNIVERSAL-FEATURE-CATALOGUE.md) and [Master Requirements Catalogue](../specifications/MASTER-REQUIREMENTS-CATALOGUE.md). Those documents provide the more detailed, current planning baseline; this summary remains useful as a domain-oriented overview.
+
 ## Capability principles
 
 - Capabilities are grouped by user outcome, not by internal team.
@@ -79,6 +83,20 @@
 
 All intelligence features are optional and must not be required for ordinary publishing.
 
+### 8. Trust, safety and community
+
+- abuse reporting, moderation queues, appeals and transparent action records
+- publication-scoped comments, discussions, following and reading lists
+- audience subscriptions and membership references through approved external entitlement contracts
+- notification preferences, consent and delivery controls
+
+### 9. Forms and structured data capture
+
+- schema-driven forms and reusable field definitions
+- conditional logic, validation and accessible form controls
+- versioned submissions linked to content and workflows
+- consent, privacy, classification, retention and export controls
+
 ### 7. Administration and configuration
 
 | Capability | Description | Phase |
@@ -143,3 +161,9 @@ The first approved implementation should deliver only:
 
 This is a recommendation, not approval.
 
+
+## Related architecture
+
+- [Platform Structural Tree](../architecture/PLATFORM-STRUCTURAL-TREE.md)
+- [Domain Pack Catalogue](../specifications/DOMAIN-PACK-CATALOGUE.md)
+- [Traceability Matrix](../specifications/TRACEABILITY-MATRIX.md)
