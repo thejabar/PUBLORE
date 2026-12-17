@@ -294,7 +294,33 @@ Maintain fixity checks, format identification, preservation events, export packa
 | FEA-186 | Sensitive-content minimisation | Foundation | No leakage in previews or unauthorised channels |
 | FEA-187 | SMS and push adapters | Advanced | Enabled only where consent, provider and jurisdiction allow |
 
-## 19. Feature selection rule
+## 19. Forms and structured data capture
+
+| Feature ID | Capability | Priority | Notes |
+|---|---|---|---|
+| FEA-190 | Schema-driven form builder | Expansion | Reusable, versioned field definitions |
+| FEA-191 | Conditional fields and validation | Expansion | Rules must be inspectable and testable |
+| FEA-192 | Public and authenticated submission portals | Expansion | Tenant, consent and anti-spam controls |
+| FEA-193 | Submission-to-workflow routing | Expansion | Link forms to review, case or approval processes |
+| FEA-194 | Submission review and export | Expansion | Policy-controlled access and retention |
+| FEA-195 | Form templates and domain pack integration | Advanced | Industry-specific reusable forms |
+| FEA-196 | Data minimisation and retention automation | Expansion | Classification and policy evidence |
+
+## 20. Community and audience engagement
+
+| Feature ID | Capability | Priority | Notes |
+|---|---|---|---|
+| FEA-200 | Follow authors, publications and topics | Expansion | Preferences and consent |
+| FEA-201 | Comments and anchored discussion | Release 1 candidate | Moderation, reporting and retention |
+| FEA-202 | Reactions and appreciation signals | Expansion | Anti-abuse and privacy controls |
+| FEA-203 | Bookmarks and reading lists | Release 1 candidate | User-controlled collections |
+| FEA-204 | Community discussion spaces | Advanced | Moderated and publication-scoped |
+| FEA-205 | Audience subscriptions and membership references | Advanced | External entitlement/payment integration |
+| FEA-206 | Member-only and subscriber content access | Advanced | Access policy and external entitlements |
+| FEA-207 | Creator/publication engagement analytics | Expansion | Privacy-aware and configurable |
+| FEA-208 | Audience moderation preferences and controls | Expansion | User safety and community standards |
+
+## 21. Feature selection rule
 
 A feature cannot enter an implementation phase without:
 
