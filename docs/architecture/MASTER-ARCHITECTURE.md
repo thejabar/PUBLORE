@@ -204,6 +204,8 @@ The search index, cache and derived output store are not authoritative sources. 
 | BC-18 | Trust, Safety and Moderation | Reports, abuse signals, moderation actions, appeals and transparency records | Unreviewable or unappealable automated decisions |
 | BC-19 | Forms and Data Capture | Versioned form definitions, submission records, validation and consent evidence | Unbounded storage of sensitive data or legal-basis determinations |
 | BC-20 | Community and Audience | Follows, comments, reactions, reading lists, discussion spaces and membership references | Payment ledgers, identity credentials or unmoderated public access |
+| BC-21 | Workspace and Portfolio | Workspace/project/case/portfolio containers, content scope and collaboration context | Authentication credentials or external identity source of truth |
+| BC-22 | Migration and Portability | Source inventories, dry-runs, mapping rehearsals, migration jobs, reconciliation and exit packages | Destructive source-system changes without separate authorisation |
 
 ## 8. Canonical content lifecycle
 
@@ -391,13 +393,50 @@ Community capabilities may include following authors/publications, comments, anc
 
 Community objects are separately governed records with author attribution, visibility, moderation status, retention and report/appeal history. Comments and reactions must never grant access to the underlying content. Membership or paid-access checks must use an approved external entitlement/payment contract; PUBLORE does not become a payment processor or external billing authority by default.
 
-## 19. Notifications and trust/safety architecture
+## 19. Workspace and portfolio architecture
+
+A workspace is an operational collaboration and organisation boundary inside the tenant/security model. It may represent a department, project, case, research programme, client engagement, publication team, product line, facility or another domain-specific working unit.
+
+A workspace is not a tenant and must not replace identity or authentication. It references authorised users, teams and organisations through approved identity contracts. It owns workspace-level content scope, configuration references, project/portfolio structure, collaboration context and lifecycle state.
+
+The architecture must distinguish:
+- Tenant: security and commercial isolation boundary.
+- Organisation: legal/institutional entity or business identity.
+- Workspace: collaboration and content-scope boundary.
+- Project/case/programme: work context within a workspace.
+- Publication/collection: audience-facing content grouping.
+
+Cross-workspace sharing must be explicit, policy evaluated, time-bound where appropriate and auditable. Workspace closure must define what is archived, transferred, retained or deleted.
+
+## 20. Migration and portability architecture
+
+Migration is a governed product capability, not a one-off script. A migration plan records source and target scope, source inventory, ownership, format/profile, mapping version, validation rules, expected counts, checksums, exceptions, permissions and rollback/cutover strategy.
+
+Required stages:
+1. Discover source systems and inventory data.
+2. Classify formats, relationships, rights and sensitivity.
+3. Rehearse mappings against representative samples.
+4. Run a dry-run and report record counts, losses and exceptions.
+5. Execute an authorised, resumable, idempotent batch migration.
+6. Reconcile counts, checksums, relationships and sample content.
+7. Obtain owner acceptance before cutover.
+8. Preserve source data according to the approved retention plan.
+
+PUBLORE must not delete or mutate source-system records as a side effect of importing them. Source decommissioning requires separate explicit authorisation. The complete portability bundle must include content, metadata, assets, identifiers, rights, revisions, relationships, provenance and checksums.
+
+## 21. Verified redaction and controlled disclosure
+
+Redaction must create a controlled derivative and leave the authoritative original unchanged and access-restricted. A visual black rectangle is not a valid redaction if the underlying text, OCR layer, embedded image, annotation, attachment, metadata or alternate export still contains the restricted information.
+
+The redaction workflow must record the policy, authorised reviewer, reason, scope, affected node/asset references, output profile and verification evidence. Verification must inspect text extraction, embedded assets, metadata, layers, comments and generated output artefacts. Redaction failures block disclosure. The original remains accessible only under its original access policy and any legal-hold or retention rules.
+
+## 22. Notifications and trust/safety architecture
 
 Notifications are workflow outputs, not ad hoc messages from arbitrary modules. The notification context must respect channel preferences, consent, quiet hours, tenant policy and data sensitivity. Sensitive content must not be placed in insecure notification subjects, previews or payloads. Delivery must be retryable, deduplicated and auditable. Channel providers remain replaceable adapters.
 
 Public publishing requires abuse reporting, moderation queues, rate controls, escalation, appeal and attributable action history. Automated classifiers may assist triage, but high-impact restrictions require a defined human-review policy. Moderation policy is versioned and may be configured by publication/domain only within core safety constraints.
 
-## 20. Resilience and failure behaviour
+## 23. Resilience and failure behaviour
 
 | Failure | Required behaviour |
 |---|---|
@@ -414,7 +453,7 @@ Public publishing requires abuse reporting, moderation queues, rate controls, es
 | Moderation automation unavailable | Route to a manual queue or safe default; do not automatically publish reported content |
 | Backup restore fails | Stop release and investigate; do not claim recoverability without test evidence |
 
-## 21. Architecture quality attributes
+## 24. Architecture quality attributes
 
 Every quality attribute must have a measurable target before implementation. Do not invent numeric SLOs at this stage.
 
@@ -431,7 +470,7 @@ Required quality scenarios:
 - Maintainability and upgrade compatibility.
 - Cost transparency for storage, rendering, AI and distribution.
 
-## 22. Explicit non-goals for the first architecture baseline
+## 25. Explicit non-goals for the first architecture baseline
 
 - Not every industry pack ships in the first release.
 - Not every document format must be losslessly interchangeable.
@@ -442,7 +481,7 @@ Required quality scenarios:
 - Not an identity, billing, ERP, LMS or records platform replacement.
 - Not a commitment to federation, blockchain, digital signatures or public APIs before threat and business evaluation.
 
-## 23. Architecture review exit criteria
+## 26. Architecture review exit criteria
 
 This architecture is ready for a human design review when:
 
