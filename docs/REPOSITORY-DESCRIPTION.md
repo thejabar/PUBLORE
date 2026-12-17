@@ -29,7 +29,7 @@ PUBLORE is a proposed universal platform for creating, structuring, transforming
 
 The project is being researched for use by individuals, publishers, educational institutions, research organisations, enterprises, public-sector bodies and content-intensive industries around the world.
 
-The repository currently contains the project manifesto, research landscape, conceptual technical foundation, product capabilities, governance principles and gated roadmap. Software implementation has not been authorised.
+The repository contains the A-Z manifesto, global research landscape, master architecture, structural tree, module catalogue, canonical content and transformation specifications, requirements and feature catalogues, domain-pack model, traceability matrix, governance principles, architecture reviews and gated implementation plan. Software implementation has not been authorised.
 
 ## Public positioning rules
 
