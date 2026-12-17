@@ -220,6 +220,23 @@ IDs are stable traceability identifiers. Do not rename an ID merely because a fo
         +-- OPS-080 Deployment and health management
         +-- OPS-090 Upgrade and migration controls
         +-- OPS-100 Incident and operational runbooks
+    |
+    +-- 19 NOTIFICATIONS AND COMMUNICATION (COM-000)
+    |   +-- COM-010 Notification orchestration
+    |   +-- COM-020 Channel adapters (email, in-app, push, SMS where approved)
+    |   +-- COM-030 Template and localisation registry
+    |   +-- COM-040 User preferences and consent
+    |   +-- COM-050 Delivery status, retry and deduplication
+    |   +-- COM-060 Sensitive-content minimisation
+    |
+    +-- 20 TRUST, SAFETY AND MODERATION (TRU-000)
+        +-- TRU-010 Content and account reporting
+        +-- TRU-020 Abuse/spam signal intake
+        +-- TRU-030 Moderation queues and assignment
+        +-- TRU-040 Policy-based actions and restrictions
+        +-- TRU-050 Appeals and reinstatement
+        +-- TRU-060 Transparency and moderator audit
+        +-- TRU-070 Risk-based automation with human oversight
 
 ## 3. Logical dependency tree
 
@@ -303,6 +320,8 @@ The following is the intended structure when implementation is separately author
     |   +-- editorial-scholarly/         (EDT-000)
     |   +-- digital-assets/              (DAM-000)
     |   +-- knowledge-discovery/         (KNO-000)
+    |   +-- notifications/               (COM-000)
+    |   +-- trust-safety-moderation/     (TRU-000)
     |   +-- domain-packs/                (DOM-000)
     |   +-- intelligence/                (INT-000)
     |   +-- rights-records/              (RGT-000)
@@ -318,6 +337,8 @@ The following is the intended structure when implementation is separately author
     |   +-- configuration/
     |   +-- audit-provenance/
     |   +-- integration-gateway/
+    |   +-- notification-delivery/
+    |   +-- abuse-prevention-controls/
     |
     +-- contracts/
     |   +-- public-api/
@@ -406,6 +427,8 @@ Each test uses a stable identifier:
 - A11Y-xxxx: accessibility test.
 - PERF-xxxx: performance test.
 - MIG-xxxx: migration test.
+- MOD-xxxx: moderation and appeal test.
+- NOT-xxxx: notification and delivery test.
 - UAT-xxxx: user acceptance test.
 
 Tests must trace to requirement IDs in the [Traceability Matrix](../specifications/TRACEABILITY-MATRIX.md).
