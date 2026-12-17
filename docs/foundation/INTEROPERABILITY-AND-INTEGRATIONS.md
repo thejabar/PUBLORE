@@ -18,8 +18,8 @@
 | System | Owns | PUBLORE may do | PUBLORE must not do |
 |---|---|---|---|
 | PUBLORE | Content, editorial workflows, publication data, content structures, document transformation | Store/manage/publish content; run transformations; expose PUBLORE APIs | Own identity/billing; own research intelligence; access foreign DBs |
-| MavenMeeM Admin | Identity, authentication, roles, permissions, billing, commercial administration | Validate identity/session context; request authorisation decisions; receive entitlement/billing context via contract | Create alternate user store; bypass auth/permissions; read/write Admin DB |
-| AcademyOS | Research-intelligence capabilities | Request/provide approved research-intelligence signals via contract | Depend on AcademyOS for ordinary publishing; copy internal models/DB; own research intelligence |
+| External Identity and Commercial Platform | Identity, authentication, roles, permissions, billing, commercial administration | Validate identity/session context; request authorisation decisions; receive entitlement/billing context via contract | Create alternate user store; bypass auth/permissions; read/write Admin DB |
+| Optional Research Intelligence Service | Research-intelligence capabilities | Request/provide approved research-intelligence signals via contract | Depend on Optional Research Intelligence Service for ordinary publishing; copy internal models/DB; own research intelligence |
 
 ## Integration patterns
 
@@ -28,10 +28,10 @@
 | REST/HTTP API | Synchronous queries/commands | Preferred default; versioned contracts |
 | Webhooks/events | State change notifications | Signed, retryable, idempotent handlers |
 | File/package exchange | Bulk import/export | Manifest + checksums + validation report |
-| OIDC/OAuth2 token flow | Identity context delegation | MavenMeeM Admin remains authority |
+| OIDC/OAuth2 token flow | Identity context delegation | External Identity and Commercial Platform remains authority |
 | Scheduled sync | Non-real-time reference updates | Only for approved reference data; no DB replication |
 
-## MavenMeeM Admin integration (conceptual)
+## External Identity and Commercial Platform integration (conceptual)
 
 **Status:** boundary defined; contract not confirmed in this phase.
 
@@ -43,16 +43,16 @@
 
 **Independence rule:** PUBLORE stores external user/tenant references, not credential secrets. If Admin is unavailable, behaviour must follow an explicit fail-safe policy (e.g., read-only or deny protected actions), never silent privilege escalation.
 
-## AcademyOS integration (conceptual)
+## Optional Research Intelligence Service integration (conceptual)
 
 **Status:** optional; contract not confirmed.
 
 | Direction | Data | Purpose |
 |---|---|---|
-| PUBLORE -> AcademyOS | publication/content metadata references (approved) | request research-intelligence analysis |
-| AcademyOS -> PUBLORE | intelligence signals/annotations (approved) | enrich discovery or editorial insight |
+| PUBLORE -> Optional Research Intelligence Service | publication/content metadata references (approved) | request research-intelligence analysis |
+| Optional Research Intelligence Service -> PUBLORE | intelligence signals/annotations (approved) | enrich discovery or editorial insight |
 
-**Independence rule:** if AcademyOS is unavailable, PUBLORE continues all ordinary publishing, editorial, and transformation functions. AcademyOS-derived data is marked as external/provenanced.
+**Independence rule:** if Optional Research Intelligence Service is unavailable, PUBLORE continues all ordinary publishing, editorial, and transformation functions. Optional Research Intelligence Service-derived data is marked as external/provenanced.
 
 ## External standards/interfaces (candidate)
 
@@ -64,7 +64,7 @@
 | Identifiers | DOI, ORCID, ROR, ISBN/ISSN (as references) | external identifier linking |
 | Accessibility | WCAG, EPUB Accessibility | output quality |
 | Documents | DOCX, PDF, EPUB, HTML, Markdown | transformation formats |
-| Auth | OAuth2/OIDC | delegated identity context (authority remains MavenMeeM Admin) |
+| Auth | OAuth2/OIDC | delegated identity context (authority remains External Identity and Commercial Platform) |
 | Webhooks | Signed HTTP webhooks | event delivery |
 
 Adoption requires evaluation and a recorded decision per interface.
@@ -91,9 +91,9 @@ Adoption requires evaluation and a recorded decision per interface.
 
 | Integration | Failure | Fallback |
 |---|---|---|
-| MavenMeeM Admin auth/permissions | unavailable/timeout | deny protected actions; allow only explicitly approved anonymous/public paths; log incident |
-| MavenMeeM Admin billing/entitlement | unavailable | follow contract-defined safe mode (usually deny new commercial action, preserve existing content) |
-| AcademyOS intelligence | unavailable | hide/mark intelligence features unavailable; core publishing unaffected |
+| External Identity and Commercial Platform auth/permissions | unavailable/timeout | deny protected actions; allow only explicitly approved anonymous/public paths; log incident |
+| External Identity and Commercial Platform billing/entitlement | unavailable | follow contract-defined safe mode (usually deny new commercial action, preserve existing content) |
+| Optional Research Intelligence Service intelligence | unavailable | hide/mark intelligence features unavailable; core publishing unaffected |
 | External identifier service | unavailable | queue/retry lookup; allow manual identifier entry if policy permits |
 | Export/render dependency | failure | fail job with report; do not publish broken output |
 
@@ -109,7 +109,7 @@ Adoption requires evaluation and a recorded decision per interface.
 
 ## Open questions
 
-- Exact MavenMeeM Admin contract (endpoints, claims, entitlements) - requires confirmed assessment.
-- Exact AcademyOS contract and data model - requires confirmed assessment.
+- Exact External Identity and Commercial Platform contract (endpoints, claims, entitlements) - requires confirmed assessment.
+- Exact Optional Research Intelligence Service contract and data model - requires confirmed assessment.
 - Whether OAI-PMH is needed for first academic release.
 - Event bus vs direct webhooks for first implementation.
