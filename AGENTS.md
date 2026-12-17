@@ -12,6 +12,12 @@ Before changing files, read:
 2. `docs/PUBLIC-PRIVATE-BOUNDARY.md`
 3. `docs/REPOSITORY-DESCRIPTION.md`
 4. `docs/governance/PUBLICATION-REVIEW.md`
+5. `docs/architecture/MASTER-ARCHITECTURE.md`
+6. `docs/architecture/PLATFORM-STRUCTURAL-TREE.md`
+7. `docs/architecture/ARCHITECTURE-INVARIANTS-A-Z.md`
+8. `docs/specifications/MASTER-REQUIREMENTS-CATALOGUE.md`
+9. `docs/specifications/TRACEABILITY-MATRIX.md`
+10. `docs/roadmap/MASTER-IMPLEMENTATION-PLAN.md`
 
 ## Public-scope rules
 
@@ -24,6 +30,13 @@ Before changing files, read:
 - Distinguish proposed, researched, designed, implemented, tested and production capabilities accurately.
 - Do not claim certification, compliance, security assurance or standards conformance without evidence.
 - Do not add a licence grant until a licensing decision is approved.
+
+## Traceability rules
+
+- Preserve stable module IDs, requirement IDs, feature IDs, architecture decision IDs and test IDs.
+- Every implementation task must link to requirements, owning modules, A-Z invariants and acceptance tests.
+- Do not create implementation work from a diagram or feature list alone; the relevant gate and authorisation must be satisfied.
+- Update the structural tree, module catalogue, requirements and traceability matrix together when module boundaries change.
 
 ## Technical content
 
