@@ -4,6 +4,10 @@
 - **Last updated:** 2026-12-17
 - **Purpose:** Define how PUBLORE supports different industries without rewriting the core.
 
+## Expanded global domain catalogue
+
+The industry portfolio and candidate domain-pack IDs are maintained in the [Global Domain Pack Catalogue](../specifications/DOMAIN-PACK-CATALOGUE.md). That catalogue covers sector examples, pack maturity levels, configuration layering and prioritisation. It is a proposal register, not a claim that every pack has been implemented or validated.
+
 ## Concept
 
 A **domain pack** is a configurable bundle that adapts the PUBLORE core to a specific domain. The core provides the canonical model, transformation, workflow engine, publishing, and governance primitives. Domain packs provide the domain-specific meaning.
@@ -20,6 +24,7 @@ A **domain pack** is a configurable bundle that adapts the PUBLORE core to a spe
 | Templates/rendering | HTML article template, PDF report template, EPUB book template |
 | Transform mappings | import/export mappings for domain formats |
 | Permissions/policy hooks | who can publish, who can approve, retention category (enforced with identity system) |
+| Forms and data capture | structured intake forms, field schemas, consent notices, submission validation and routing |
 | UI labels/navigation (future) | domain terminology and views |
 
 ## What a domain pack must not do
@@ -136,6 +141,12 @@ Standards adoption is selective and must be documented per pack.
 **Outputs:** HTML, PDF, searchable knowledge index.
 
 **Governance:** retention and review-date enforcement; access classification.
+
+## Related specifications
+
+- [Global Domain Pack Catalogue](../specifications/DOMAIN-PACK-CATALOGUE.md)
+- [Master Requirements Catalogue](../specifications/MASTER-REQUIREMENTS-CATALOGUE.md)
+- [Platform Structural Tree](../architecture/PLATFORM-STRUCTURAL-TREE.md)
 
 ## Risks and controls
 
