@@ -40,6 +40,8 @@ The entries below are proposals. They do not silently amend the existing project
 | ADR-PUB-018 | Deployment profile | Select initial hosting and tenancy model after threat, cost, residency and support analysis | Avoids unsupported operational promises | Open; P1 assessment |
 | ADR-PUB-019 | Licensing | Do not add an open-source licence until legal and commercial model is approved | Repository visibility does not grant licence rights | Open; project owner/legal decision |
 | ADR-PUB-020 | Federation | Keep ActivityPub and other federation protocols optional until moderation, security and support are assessed | Federation expands reach and abuse surface | Monitor; P10 candidate |
+| ADR-PUB-021 | Schema-driven forms | Treat form definitions, versions and submissions as first-class bounded-context objects linked to content and workflows | Supports structured intake and data capture across industries | Proposed; approve at P1 |
+| ADR-PUB-022 | Community and audience | Provide publication-scoped follows, comments, reactions, reading lists and membership references with trust/safety controls | Supports community publishing without conflating social interactions with content ownership or payment processing | Proposed; approve at P1
 
 ## 3. Required decision template
 
