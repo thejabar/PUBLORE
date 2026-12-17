@@ -126,6 +126,8 @@ Contains user outcomes and bounded contexts:
 - Licensing and rights records.
 - Notification orchestration.
 - Analytics and reporting.
+- Notification and communication orchestration.
+- Trust, safety, content moderation and appeals.
 - Integration management.
 
 ### 6.4 Content intelligence and transformation layer
@@ -197,6 +199,8 @@ The search index, cache and derived output store are not authoritative sources. 
 | BC-14 | Integration | External contracts, adapters, sync state, webhooks | Foreign-system internal data stores |
 | BC-15 | Analytics | Aggregated metrics and reporting projections | Access-control decisions |
 | BC-16 | Operations | Health, jobs, telemetry, retention execution | Product domain policy definitions |
+| BC-17 | Notifications and Communication | Notification orchestration, channel preferences, delivery status and templates | Identity credentials, unrestricted external messaging |
+| BC-18 | Trust, Safety and Moderation | Reports, abuse signals, moderation actions, appeals and transparency records | Unreviewable or unappealable automated decisions |
 
 ## 8. Canonical content lifecycle
 
