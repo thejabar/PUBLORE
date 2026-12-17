@@ -10,7 +10,7 @@
 - Observable, supportable, and recoverable.
 - Secure by default.
 - Scales from small team to institutional deployment.
-- Does not require AcademyOS for ordinary publishing.
+- Does not require Optional Research Intelligence Service for ordinary publishing.
 
 ## Deployment profiles (candidate)
 
@@ -79,7 +79,7 @@ Rules:
 - incident response
 - job queue backlog recovery
 - content reindex/re-render
-- integration outage handling (MavenMeeM Admin / AcademyOS)
+- integration outage handling (External Identity and Commercial Platform / Optional Research Intelligence Service)
 
 ## Release and change management (future)
 
@@ -109,7 +109,7 @@ Capacity planning must include storage growth for assets, versions, and rendered
 
 ## Local development constraint
 
-The primary Windows working directory is `D:\PUBLORE`. During foundation and early setup, keep project files and supporting tools on D: drive where feasible. Do not install or modify global tooling during the initial foundation phase.
+The primary Windows working directory is the approved local workspace. During foundation and early setup, keep project files and supporting tools on approved local development storage where feasible. Do not install or modify global tooling during the initial foundation phase.
 
 ## Production readiness gate (future)
 
