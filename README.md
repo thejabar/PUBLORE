@@ -2,59 +2,90 @@
 
 **Create. Transform. Organise. Publish. Discover.**
 
-PUBLORE is a proposed universal content intelligence, document transformation, knowledge management and publishing ecosystem. It is intended to support individuals, publishers, educational institutions, research organisations, enterprises and public-sector organisations through a configurable core and industry-specific domain packs.
+PUBLORE is a proposed **universal content intelligence, document transformation, knowledge management and publishing ecosystem**. It is being designed for people and organisations that create, govern, transform, distribute and preserve structured information.
 
-> **Current status: Foundation and research phase. Software implementation has not been authorised.**
+Its intended scope spans open publishing, academic and scholarly communication, education, technical documentation, enterprise knowledge, professional publishing, public information and other content-intensive domains.
 
-## Mission
+> **Project status: Foundation and architecture research. Production software implementation has not been authorised.**
 
-Build one extensible content foundation that can support multiple document types, publishing models, industries, workflows, deployment models and output formats without turning every new use case into a rewrite of the core.
+## Vision
 
-Academic and open publishing are initial product applications, not architectural limits.
+Build a configurable content foundation that can represent meaning and structure independently of any single file format, then support different industries through domain-specific schemas, metadata profiles, workflows, policies, templates and integrations.
 
-## Product boundaries
+PUBLORE's central design proposition is:
 
-- **PUBLORE** owns publishing, editorial workflows, publication data, content structures and document transformation capabilities.
-- **MavenMeeM Admin** remains the authority for its existing identity, authentication, roles, permissions, billing and commercial administration.
-- **AcademyOS** remains the authority for its existing research-intelligence capabilities.
-- Integrations must use approved, documented interfaces. PUBLORE must not directly access another system's internal database.
-- PUBLORE must be capable of ordinary independent publishing without requiring AcademyOS to be available.
+**One adaptable content foundation. Multiple domain profiles. Multiple publishing and operating models.**
 
-## Initial foundation objectives
+Academic and open publishing are important initial use cases, not limits on the platform's intended scope.
 
-1. Research relevant products, standards, protocols and industry needs.
-2. Produce the A–Z PUBLORE Manifesto.
-3. Specify the canonical content model and transformation architecture.
-4. Design configurable industry domain packs.
-5. Define publishing, editorial, academic and enterprise capabilities.
-6. Specify security, privacy, governance, interoperability and deployment.
-7. Assess MavenMeeM and AcademyOS through confirmed, read-only repository access.
-8. Conduct ten distinct completeness reviews and a consolidated gap analysis.
-9. Produce a gated implementation roadmap.
+## What PUBLORE is being designed to support
 
-## Repository status
+- **Content authoring and management:** structured documents, reusable components, assets, metadata and content relationships.
+- **Document transformation:** import, normalisation, validation, rendering and export across formats such as HTML, DOCX, PDF, XML, Markdown and EPUB, subject to format-specific fidelity limits.
+- **Publishing:** articles, blogs, research outputs, journals, books, educational resources, technical content and organisational publications.
+- **Editorial workflows:** drafting, review, approval, release, correction, retraction and version history.
+- **Knowledge management:** classification, search, discovery, relationships, provenance and content lifecycle management.
+- **Industry adaptability:** configurable domain packs for sector-specific document types, terminology, workflows, validation and output profiles.
+- **Organisational deployment:** configurable SaaS, dedicated, private-cloud, hybrid or self-hosted models where supported by future architecture and operational requirements.
+- **Interoperability:** documented APIs, portable content representations and evaluated open standards.
 
-This repository begins as a documentation-first project bootstrap. The first milestone is **PUBLORE Foundation Milestone 001**. No production application code, database implementation, migrations, external integrations or deployment work is authorised during this milestone.
+These are product goals under research and specification, not claims that these capabilities are already implemented or production-ready.
 
-See:
+## Design principles
+
+1. **Canonical content, not format lock-in.** Preserve structure, meaning, metadata and relationships independently of a particular output format.
+2. **Universal core, specialised profiles.** Add domain-specific behaviour through governed configuration and extensions rather than uncontrolled forks.
+3. **Transformation with visible fidelity.** Validate conversions and report unsupported or lossy features instead of silently discarding information.
+4. **Interoperability by contract.** Exchange information through documented interfaces and standard formats.
+5. **Security and governance by design.** Account for access control, privacy, provenance, auditability, retention and deployment boundaries.
+6. **Independent operation.** Core publishing should not require optional AI or external intelligence services to be available.
+7. **Human accountability.** Automation and AI should assist users without silently changing authoritative content or obscuring responsibility.
+
+## Who PUBLORE is intended for
+
+Authors, educators, students, researchers, editors, publishers, universities, research organisations, professional associations, businesses, public-sector bodies and other organisations with content-intensive workflows.
+
+## Potential application areas
+
+The domain research includes education and research; scientific and scholarly publishing; healthcare and life sciences; financial and professional services; legal and public-sector information; energy and engineering; construction and real estate; manufacturing and supply chains; software and telecommunications; media and publishing; agriculture and food production; transport and logistics; hospitality and tourism; environmental services; and other sectors.
+
+Industry suitability, regulatory requirements and deployment constraints must be assessed for each intended use. A domain pack is not, by itself, proof of regulatory compliance.
+
+## Architecture and standards research
+
+The foundation evaluates established approaches and standards for structured content, scholarly publishing, documentation, metadata, provenance, accessibility, document formats and interoperability. Candidate references include Parsoid, DITA, JATS, DocBook, Schema.org, W3C PROV, IIIF, Web Annotation, ActivityPub, OpenAPI and relevant document standards.
+
+PUBLORE does not claim to implement or conform to these references merely by studying them. Adoption will be documented through explicit compatibility decisions and tests.
+
+## Current project phase
+
+The repository contains the documentation-first foundation: product manifesto, research landscape, technical direction, content model, transformation architecture, domain-pack concept, governance, security considerations, interoperability direction, completeness reviews and a gated roadmap.
+
+**No production application code, database implementation, migrations, runtime integrations or deployment has been authorised in the current foundation phase.**
+
+## Repository guide
 
 - [Project charter](docs/PROJECT-CHARTER.md)
-- [OpenCode initialization directive](docs/OPENCODE-INITIALIZATION-DIRECTIVE.md)
-- [Development governance](docs/governance/DEVELOPMENT-GOVERNANCE.md)
-- [Decision log](docs/governance/DECISION-LOG.md)
+- [A–Z manifesto](docs/manifesto/PUBLORE-MANIFESTO-A-Z.md)
+- [Research landscape](docs/research/RESEARCH-LANDSCAPE.md)
+- [Technical foundation](docs/foundation/TECHNICAL-FOUNDATION.md)
+- [Canonical content model](docs/foundation/CANONICAL-CONTENT-MODEL.md)
+- [Transformation architecture](docs/foundation/TRANSFORMATION-ARCHITECTURE.md)
+- [Domain packs](docs/foundation/DOMAIN-PACKS.md)
+- [Product capabilities](docs/foundation/PRODUCT-CAPABILITIES.md)
+- [Interoperability and integration principles](docs/foundation/INTEROPERABILITY-AND-INTEGRATIONS.md)
+- [Security, privacy and governance](docs/foundation/SECURITY-PRIVACY-GOVERNANCE.md)
+- [Deployment and operations](docs/foundation/DEPLOYMENT-AND-OPERATIONS.md)
+- [Implementation roadmap](docs/foundation/IMPLEMENTATION-ROADMAP.md)
+- [Ten completeness reviews and gap analysis](docs/reviews/COMPLETENESS-REVIEWS.md)
+- [Repository description](docs/REPOSITORY-DESCRIPTION.md)
 
-## Development environment
+## Project status and contribution
 
-The primary Windows working directory is `D:\PUBLORE`. Keep project files, SDKs and supporting tools on the D: drive where feasible. Do not install or modify global tooling during the initial foundation phase.
+PUBLORE is in its foundation and research phase. External contributions, product feedback and standards research may be considered through the repository's contribution process once that process and project licensing position are approved.
+
+No open-source licence has been selected. Until a licence is approved and published, this repository does not grant permission to reuse, modify, distribute or create derivative works beyond rights granted by applicable law.
 
 ## Naming
 
-The official product name is **PUBLORE**. Do not use alternative spellings such as PUBLORA in documentation, identifiers, repository metadata or branding.
-
-## Licence
-
-No open-source licence has been selected. Until an explicit licensing decision is approved, do not add a licence grant or imply that the project is open source. See the decision log.
-
-## Status
-
-Planning and research only. All implementation phases require explicit approval.
+The official product name is **PUBLORE**.
