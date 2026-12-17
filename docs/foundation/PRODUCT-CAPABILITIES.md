@@ -83,21 +83,21 @@ This document is the original high-level capability map. The expanded architectu
 
 All intelligence features are optional and must not be required for ordinary publishing.
 
-### 8. Trust, safety and community
+### Trust, safety and community
 
 - abuse reporting, moderation queues, appeals and transparent action records
 - publication-scoped comments, discussions, following and reading lists
 - audience subscriptions and membership references through approved external entitlement contracts
 - notification preferences, consent and delivery controls
 
-### 9. Forms and structured data capture
+### Forms and structured data capture
 
 - schema-driven forms and reusable field definitions
 - conditional logic, validation and accessible form controls
 - versioned submissions linked to content and workflows
 - consent, privacy, classification, retention and export controls
 
-### 7. Administration and configuration
+### Administration and configuration
 
 | Capability | Description | Phase |
 |---|---|---|
