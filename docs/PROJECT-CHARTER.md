@@ -34,7 +34,7 @@ Build one extensible content foundation that can support multiple document types
 | G4 | Define configurability | Domain pack model and initial pack profiles |
 | G5 | Define capabilities | Publishing, editorial, academic, and enterprise capability map |
 | G6 | Define trust and operability | Security, privacy, governance, interoperability, and deployment specs |
-| G7 | Respect system boundaries | Confirmed integration boundaries for MavenMeeM Admin and AcademyOS |
+| G7 | Respect system boundaries | Confirmed integration boundaries for External Identity and Commercial Platform and Optional Research Intelligence Service |
 | G8 | Validate completeness | Ten completeness reviews and consolidated gap analysis |
 | G9 | Enable execution | Gated implementation roadmap with explicit approval points |
 
@@ -44,7 +44,7 @@ Build one extensible content foundation that can support multiple document types
 - No UI implementation.
 - No external service integrations or credentials.
 - No deployment, infrastructure provisioning, or CI/CD build pipelines for an application.
-- No modification of MavenMeeM Admin or AcademyOS.
+- No modification of External Identity and Commercial Platform or Optional Research Intelligence Service.
 - No direct access to any other system's internal database.
 - No licence grant or open-source declaration.
 
@@ -53,8 +53,8 @@ Build one extensible content foundation that can support multiple document types
 | Area | Owner | Notes |
 |---|---|---|
 | Publishing, editorial workflows, publication data, content structures, document transformation | PUBLORE | Core product scope |
-| Identity, authentication, roles, permissions, billing, commercial administration | MavenMeeM Admin | External authority; integrate via approved documented interfaces only |
-| Research-intelligence capabilities | AcademyOS | External authority; integrate via approved documented interfaces only; PUBLORE must function without it |
+| Identity, authentication, roles, permissions, billing, commercial administration | External Identity and Commercial Platform | External authority; integrate via approved documented interfaces only |
+| Research-intelligence capabilities | Optional Research Intelligence Service | External authority; integrate via approved documented interfaces only; PUBLORE must function without it |
 
 These boundaries are hard constraints. A proposal that violates them is out of scope unless a recorded decision explicitly changes the boundary.
 
@@ -63,7 +63,7 @@ These boundaries are hard constraints. A proposal that violates them is out of s
 - **Product and architecture:** defines what PUBLORE is and how it should be built.
 - **Engineering (future):** consumes the roadmap and specs when implementation is authorised.
 - **Operations and security (future):** consumes governance, deployment, and security requirements.
-- **Integration partners (MavenMeeM Admin, AcademyOS):** need clear interface and ownership boundaries.
+- **Integration partners (External Identity and Commercial Platform, Optional Research Intelligence Service):** need clear interface and ownership boundaries.
 - **Publishers, institutions, enterprises, public-sector users (future):** represented through domain needs and capability requirements.
 
 ## Deliverables
@@ -92,8 +92,8 @@ The foundation milestone is complete when the following exist, are internally co
 ## Constraints
 
 - Documentation-first. No implementation without explicit approval.
-- Windows working directory: `D:\PUBLORE`.
-- Keep project files and supporting tools on D: drive where feasible.
+- Local workstation paths are environment-specific and must not be treated as product architecture.
+- Keep project files and supporting tools on approved local development storage where feasible.
 - Do not install or modify global tooling during the initial foundation phase.
 - No force-push; preserve existing work.
 - No direct cross-system database access.
@@ -101,7 +101,7 @@ The foundation milestone is complete when the following exist, are internally co
 ## Assumptions
 
 - The repository remains the canonical home for foundation documentation until a separate system is approved.
-- MavenMeeM Admin and AcademyOS interfaces will be confirmed later through read-only, approved access; this phase records boundary assumptions, not internal details.
+- External Identity and Commercial Platform and Optional Research Intelligence Service interfaces will be confirmed later through read-only, approved access; this phase records boundary assumptions, not internal details.
 - Initial domain focus includes academic/open publishing, but the core must remain domain-agnostic.
 
 ## Risks
@@ -110,7 +110,7 @@ The foundation milestone is complete when the following exist, are internally co
 |---|---|---|
 | Scope expands into implementation | Wasted effort, governance breach | Hard "no implementation" gate; decision log for any exception |
 | Core becomes academic-only | Limits product vision | Domain-pack model; explicit independence requirements |
-| Boundary drift with MavenMeeM/AcademyOS | Integration and ownership conflicts | Boundary table in every relevant doc; no DB access rule |
+| Boundary drift with external platform and research-intelligence services | Integration and ownership conflicts | Boundary table in every relevant doc; no DB access rule |
 | Documentation sprawl / contradiction | Unusable foundation | Single source per topic; reviews and link validation |
 | Unverified claims about external systems | False requirements | Mark assumptions; require confirmed read-only access for system assessments |
 
