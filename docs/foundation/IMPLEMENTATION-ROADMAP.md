@@ -4,6 +4,10 @@
 - **Last updated:** 2026-12-17
 - **Purpose:** Provide a gated path from foundation to implementation.
 
+## Relationship to the master implementation plan
+
+This file is the original high-level roadmap summary. The detailed phased delivery sequence, work packages, release gates, acceptance evidence and cross-phase controls now live in the [Master Implementation Plan](../roadmap/MASTER-IMPLEMENTATION-PLAN.md). Use that document as the detailed planning baseline. The existing approval rules and open decisions in this repository remain authoritative; neither roadmap authorises implementation by itself.
+
 ## Roadmap rules
 
 - No phase starts without explicit approval recorded in the decision log.
@@ -21,7 +25,7 @@
 | 3 | Domain pack expansion | Add second domain pack and richer workflows | Not authorised |
 | 4 | Intelligence and scale | Optional intelligence, integrations, operational hardening | Not authorised |
 
-## Phase 0 - Foundation (current)
+## Phase 0 - Foundation (current; baseline documentation completed, owner review pending)
 
 **Entry:** repository bootstrap.
 
