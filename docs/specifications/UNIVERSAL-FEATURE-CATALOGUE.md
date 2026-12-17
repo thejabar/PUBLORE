@@ -320,7 +320,39 @@ Maintain fixity checks, format identification, preservation events, export packa
 | FEA-207 | Creator/publication engagement analytics | Expansion | Privacy-aware and configurable |
 | FEA-208 | Audience moderation preferences and controls | Expansion | User safety and community standards |
 
-## 21. Feature selection rule
+## 21. Workspace and portfolio management
+
+| Feature ID | Capability | Priority | Notes |
+|---|---|---|---|
+| FEA-209 | Workspace, project, case and programme spaces | Release 1 candidate | Distinguish tenant, organisation and workspace |
+| FEA-210 | Workspace templates and configurable hierarchy | Expansion | Industry-specific terminology and structure |
+| FEA-211 | Workspace membership references and scoped access | Foundation | Consume approved external identity/authorisation claims |
+| FEA-212 | Content and asset scoping by workspace | Release 1 candidate | Enforce policy at resource boundary |
+| FEA-213 | Cross-workspace sharing and transfer | Expansion | Explicit, limited and audited |
+| FEA-214 | Workspace closure, archive and transfer | Expansion | Retention and legal-hold aware |
+
+## 22. Migration and portability
+
+| Feature ID | Capability | Priority | Notes |
+|---|---|---|---|
+| FEA-215 | Source-system inventory and migration discovery | Foundation | Read-only inventory first |
+| FEA-216 | Mapping rehearsal and dry-run | Foundation | Predict records, losses and exceptions before execution |
+| FEA-217 | Resumable batch migration | Expansion | Idempotency, checkpoints and safe retries |
+| FEA-218 | Reconciliation and exception report | Foundation | Counts, checksums, relationships and sampled content |
+| FEA-219 | Complete exit/portability package | Foundation | Content, assets, metadata, rights, revisions and provenance |
+| FEA-220 | Controlled source cutover and rollback plan | Expansion | No implicit source deletion or alteration |
+
+## 23. Verified redaction and controlled disclosure
+
+| Feature ID | Capability | Priority | Notes |
+|---|---|---|---|
+| FEA-221 | Redaction request and review workflow | Expansion | Reason, scope, authoriser and evidence |
+| FEA-222 | Secure redaction of text, image and media content | Expansion | Preserve authoritative original under restricted access |
+| FEA-223 | Hidden-content and metadata sanitisation | Foundation for regulated profiles | Include OCR, comments, embedded files and alternate layers |
+| FEA-224 | Multi-format redaction verification | Foundation for disclosure profiles | Block export if residual content is detected |
+| FEA-225 | Disclosure evidence package | Expansion | Redaction map, verifier version and output checksums |
+
+## 24. Feature selection rule
 
 A feature cannot enter an implementation phase without:
 
