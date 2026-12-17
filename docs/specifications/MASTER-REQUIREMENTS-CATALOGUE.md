@@ -1,0 +1,238 @@
+# PUBLORE Master Requirements Catalogue
+
+- **Status:** Proposed baseline for architecture review
+- **Version:** 0.1
+- **Last updated:** 2026-12-17
+- **Purpose:** Establish stable, testable requirements for product, architecture, security, quality and operations.
+- **Implementation status:** Not authorised
+
+## 1. Requirement conventions
+
+Requirement IDs are permanent traceability keys. Do not reuse a retired ID. If a requirement is split, superseded or withdrawn, record the relationship in the traceability matrix and decision log.
+
+Priority:
+
+- **P0 - Foundation invariant:** must be resolved in architecture and preserved from the first implementation.
+- **P1 - Initial product release:** essential for a safe, useful initial vertical slice.
+- **P2 - Product expansion:** important capability for broader industry and enterprise adoption.
+- **P3 - Advanced/future:** valuable but requires separate business, technical or regulatory justification.
+
+Requirement status:
+
+- Proposed: not yet approved.
+- Approved: accepted as a product requirement.
+- Implemented: built, not necessarily verified.
+- Verified: passed the specified acceptance evidence.
+- Deferred: intentionally postponed with rationale.
+- Rejected: explicitly excluded by decision.
+
+The catalogue records proposed requirements, not a claim that they have been implemented.
+
+## 2. Product and user requirements
+
+| ID | Priority | Requirement |
+|---|---|---|
+| FR-001 | P0 | PUBLORE shall support individuals, teams, institutions and organisations through configurable operating profiles. |
+| FR-002 | P0 | PUBLORE shall separate universal platform capabilities from industry-specific domain configuration. |
+| FR-003 | P1 | Users shall be able to create, edit, save, preview and manage structured content. |
+| FR-004 | P1 | Users shall be able to create public, private, internal, restricted and embargoed content according to policy. |
+| FR-005 | P1 | Users shall be able to manage drafts, submissions, approved revisions and published releases as distinct lifecycle states. |
+| FR-006 | P1 | Users shall be able to organise content using collections, series, categories, tags and controlled vocabularies. |
+| FR-007 | P1 | Users shall be able to export their authorised content and associated metadata. |
+| FR-008 | P2 | Organisations shall be able to configure their own publications, editorial teams, branding, templates and workflows. |
+| FR-009 | P2 | Users shall be able to maintain author, contributor and organisation profile information with attribution. |
+| FR-010 | P2 | Users shall be able to collaborate through comments, assignments, review tasks and controlled editing. |
+| FR-011 | P2 | Administrators shall be able to configure domain packs without changing universal core code. |
+| FR-012 | P3 | Users may publish through federated or distributed channels where an approved interoperability profile exists. |
+
+## 3. Canonical content requirements
+
+| ID | Priority | Requirement |
+|---|---|---|
+| DAT-001 | P0 | Every managed document shall have a stable identifier independent of its file name, path or output format. |
+| DAT-002 | P0 | Every saved revision shall be immutable and shall identify its parent or branch relationship. |
+| DAT-003 | P0 | The canonical model shall distinguish document identity, revision, content structure, semantics, metadata, presentation, rights and workflow state. |
+| DAT-004 | P0 | Content shall be represented as typed, ordered nodes with stable node identifiers. |
+| DAT-005 | P0 | Extensions shall be namespaced and shall preserve unknown elements where safe and technically possible. |
+| DAT-006 | P1 | The model shall support text, headings, paragraphs, lists, tables, figures, images, media, equations, code, citations, references, notes and appendices. |
+| DAT-007 | P1 | The model shall represent authors, contributors, affiliations, organisations, licences, rights, language and publication metadata. |
+| DAT-008 | P1 | The model shall support references, citations, links, translations, derivatives, related content and external identifiers. |
+| DAT-009 | P1 | Asset records shall identify checksum, media type, dimensions/duration where relevant, rights and rendition relationships. |
+| DAT-010 | P2 | The model shall support structured data, datasets, data dictionaries, equations, charts, transcripts, time-based media and compound objects. |
+| DAT-011 | P2 | The model shall support content reuse through stable references, dependency tracking and controlled variants. |
+| DAT-012 | P2 | The model shall support multilingual and right-to-left content without flattening language or direction metadata. |
+| DAT-013 | P3 | The model may support domain-specific object types for spatial, geospatial, engineering and other specialised content. |
+
+## 4. Ingestion and transformation requirements
+
+| ID | Priority | Requirement |
+|---|---|---|
+| TRN-001 | P0 | Every transformation shall record source, parser, mapping, canonical schema, renderer, target profile and options. |
+| TRN-002 | P0 | A failed transformation shall preserve the original source artefact and shall not create a successful publication release. |
+| TRN-003 | P0 | Unsupported, omitted or lossy features shall be reported explicitly. |
+| TRN-004 | P0 | Fidelity shall be assessed across separate dimensions rather than a single opaque score. |
+| TRN-005 | P1 | Initial format evaluation shall include HTML, Markdown, DOCX and PDF import/export paths. |
+| TRN-006 | P1 | The transformation pipeline shall include file identification, quarantine, parsing, intermediate representation, canonical mapping and validation. |
+| TRN-007 | P1 | Heavy transformation and batch jobs shall be asynchronous, observable and safely retryable. |
+| TRN-008 | P1 | Transformation jobs shall be idempotent for the same source, versions, mapping profile and options where deterministic output is expected. |
+| TRN-009 | P1 | The system shall generate a validation and fidelity report for each completed conversion. |
+| TRN-010 | P2 | The system shall evaluate JATS, DITA, DocBook, EPUB, TEI and other domain-specific interchange adapters. |
+| TRN-011 | P2 | The system shall support batch import, export, migration and conversion with resumable job status. |
+| TRN-012 | P2 | The system shall support visual and semantic comparison between source and transformed outputs. |
+| TRN-013 | P3 | The system may support advanced OCR, handwriting recognition and multimodal extraction through isolated adapters. |
+| TRN-014 | P3 | The system may support layout reconstruction and specialised engineering drawing/document exchange after format-specific feasibility review. |
+
+## 5. Publishing and editorial requirements
+
+| ID | Priority | Requirement |
+|---|---|---|
+| PUB-001 | P0 | Public release shall require an explicit publication decision and immutable release record. |
+| PUB-002 | P0 | A release shall bind the approved document revision, metadata snapshot, rights/policy decision, channel and output artefacts. |
+| PUB-003 | P1 | The platform shall support articles, pages, reports and collections as initial publication types. |
+| PUB-004 | P1 | The platform shall support draft, review, approval, scheduled publication, publication and withdrawal states. |
+| PUB-005 | P1 | The platform shall provide public URLs and metadata for public content, without exposing private content. |
+| PUB-006 | P2 | The platform shall support journals, issues, volumes, editions, books, series and multi-author publications. |
+| PUB-007 | P2 | The editorial system shall support screening, assignment, review rounds, author responses and recorded decisions. |
+| PUB-008 | P2 | The platform shall support configurable single-anonymous, double-anonymous and open review models where selected by a publication. |
+| PUB-009 | P2 | The platform shall record conflicts of interest and reviewer declarations where required by workflow. |
+| PUB-010 | P2 | Corrections, withdrawals and retractions shall retain a public or policy-appropriate record of the affected release and reason. |
+| PUB-011 | P2 | The platform shall support RSS/Atom/JSON Feed, sitemap and structured metadata profiles where applicable. |
+| PUB-012 | P3 | The platform may support DOI/ISBN/ISSN registration or deposit through approved providers and eligibility checks. |
+| PUB-013 | P3 | The platform may support federated distribution through a separately assessed protocol profile. |
+
+## 6. Domain-pack requirements
+
+| ID | Priority | Requirement |
+|---|---|---|
+| DOM-001 | P0 | Every domain pack shall have a manifest, stable identifier, version and compatibility declaration. |
+| DOM-002 | P0 | A domain pack shall be declarative by default and shall not execute arbitrary code. |
+| DOM-003 | P0 | Core security and privacy invariants shall not be weakened by domain, jurisdiction or organisation configuration. |
+| DOM-004 | P1 | Packs shall define content types, schemas, metadata profiles, vocabularies, validation rules and output profiles. |
+| DOM-005 | P1 | Packs shall be independently testable against a published compatibility contract. |
+| DOM-006 | P1 | Packs shall declare dependencies, version constraints, licence, provenance and trust status. |
+| DOM-007 | P2 | Packs shall support layered jurisdiction and organisation overlays. |
+| DOM-008 | P2 | Pack updates shall include compatibility and migration impact reports. |
+| DOM-009 | P2 | An organisation shall be able to create private extensions without changing the universal core. |
+| DOM-010 | P3 | A reviewed extension SDK may support sandboxed executable extensions with signed packages and permission grants. |
+
+## 7. Workflow, governance and rights requirements
+
+| ID | Priority | Requirement |
+|---|---|---|
+| WFL-001 | P0 | Workflow state shall be separate from canonical document content. |
+| WFL-002 | P0 | Each workflow definition shall be versioned; active instances shall remain associated with their starting version unless migrated explicitly. |
+| WFL-003 | P1 | Workflows shall support assignment, review, approval, return for revision, rejection and escalation. |
+| WFL-004 | P1 | Sensitive workflows shall support separation of duties and prevent prohibited self-approval. |
+| WFL-005 | P2 | Workflows shall support parallel tasks, quorum rules, deadlines, delegation and exception paths. |
+| GOV-001 | P0 | Sensitive operations shall record actor, action, target, time, reason and outcome in an audit trail. |
+| GOV-002 | P0 | Content ownership, contributor attribution and decision responsibility shall be traceable. |
+| GOV-003 | P1 | Rights, licence, consent and embargo metadata shall be represented and visible to authorised users. |
+| GOV-004 | P1 | Retention and deletion rules shall be configurable by policy and jurisdiction. |
+| GOV-005 | P2 | Legal hold and preservation locks shall prevent prohibited disposal. |
+| GOV-006 | P2 | The platform shall support correction, retraction, appeal and policy-exception records. |
+| GOV-007 | P3 | Digital signature and trusted timestamp integrations may be added after jurisdictional and cryptographic review. |
+
+## 8. Security, privacy and tenancy requirements
+
+| ID | Priority | Requirement |
+|---|---|---|
+| SEC-001 | P0 | Access shall be denied by default unless an applicable policy grants permission. |
+| SEC-002 | P0 | Authorisation shall be checked at the resource/action boundary, not only at the user interface or API gateway. |
+| SEC-003 | P0 | Tenant and organisation isolation shall be tested against cross-tenant access attempts. |
+| SEC-004 | P0 | Draft and unpublished content shall be private by default. |
+| SEC-005 | P0 | Untrusted document parsing and media processing shall run with resource limits and isolation appropriate to risk. |
+| SEC-006 | P1 | Uploads shall be validated, quarantined and scanned before trusted use. |
+| SEC-007 | P1 | Secrets shall be held outside source control and exposed only to authorised runtime components. |
+| SEC-008 | P1 | Sensitive actions and integration calls shall be auditable. |
+| SEC-009 | P1 | APIs shall implement authentication, authorisation, rate limiting, input validation and abuse controls. |
+| SEC-010 | P2 | Deployments shall support configurable data residency and tenant-specific encryption/key options where required. |
+| SEC-011 | P2 | Privacy workflows shall support access, correction, export and deletion requests where legally applicable. |
+| SEC-012 | P2 | Security testing shall include threat modelling, dependency scanning and penetration testing before production. |
+
+## 9. Intelligence and automation requirements
+
+| ID | Priority | Requirement |
+|---|---|---|
+| AI-001 | P0 | AI shall be optional and must not be required for basic authoring, conversion or publishing. |
+| AI-002 | P0 | AI-generated or AI-modified suggestions shall be distinguishable from authoritative human-approved content. |
+| AI-003 | P1 | AI requests shall respect tenant, sensitivity, data-residency and provider-use policies. |
+| AI-004 | P1 | AI-assisted content changes shall be reviewable and attributable before becoming authoritative. |
+| AI-005 | P2 | The platform shall support provider-independent adapters and local/private models where technically appropriate. |
+| AI-006 | P2 | AI evaluations shall record model/provider versions, test sets and quality findings. |
+| AI-007 | P2 | High-impact or regulated decisions shall require human review unless a separately approved lawful policy states otherwise. |
+| AI-008 | P3 | The platform may support agentic workflow assistance with scoped tools, budgets, approvals and audit trails. |
+
+## 10. Search, knowledge and discovery requirements
+
+| ID | Priority | Requirement |
+|---|---|---|
+| KNO-001 | P1 | Public and authorised users shall be able to search content using full-text and metadata fields. |
+| KNO-002 | P1 | Search results shall enforce current access policy and must not disclose restricted metadata. |
+| KNO-003 | P2 | Search shall support facets, multilingual analysis and configurable relevance profiles. |
+| KNO-004 | P2 | Content relationships shall support related-content navigation and graph queries. |
+| KNO-005 | P2 | Recommendations shall be explainable at a user-facing level and respect privacy and access rules. |
+| KNO-006 | P3 | Knowledge graph inference may be supported with explicit source, confidence and provenance labels. |
+
+## 11. Internationalisation and accessibility requirements
+
+| ID | Priority | Requirement |
+|---|---|---|
+| I18N-001 | P0 | The content model shall use Unicode and preserve language and direction metadata. |
+| I18N-002 | P1 | User interfaces shall support localisation of labels, dates, numbers, time zones and pluralisation. |
+| I18N-003 | P1 | The architecture shall support right-to-left and mixed-direction content. |
+| I18N-004 | P1 | Published experiences shall target WCAG 2.2 AA unless a stricter applicable profile is required. |
+| I18N-005 | P1 | Images, audio, video and interactive content shall support appropriate accessible alternatives. |
+| I18N-006 | P2 | Translation workflows shall preserve source/target alignment and revision lineage. |
+| I18N-007 | P2 | Domain packs shall be localisable without forking core schemas. |
+
+## 12. Interoperability requirements
+
+| ID | Priority | Requirement |
+|---|---|---|
+| INT-001 | P0 | External interfaces shall be documented, versioned and owned. |
+| INT-002 | P0 | No integration shall require direct access to another system's internal database. |
+| INT-003 | P1 | APIs shall publish machine-readable contracts and a versioning/deprecation policy. |
+| INT-004 | P1 | Mutating API operations shall support idempotency where duplicate delivery is possible. |
+| INT-005 | P1 | Webhooks/events shall be authenticated, retryable and replay-safe. |
+| INT-006 | P1 | Import/export packages shall include manifests, checksums and validation reports. |
+| INT-007 | P2 | The platform shall evaluate connectors for LMS, repository, DAM, CMS, ECM, ERP and CRM systems. |
+| INT-008 | P2 | The platform shall support external scholarly, organisational and publication identifiers where relevant. |
+| INT-009 | P3 | Federation protocols shall be implemented only after security, abuse and moderation review. |
+
+## 13. Operational and quality requirements
+
+| ID | Priority | Requirement |
+|---|---|---|
+| OPS-001 | P0 | Every asynchronous job shall expose state, progress or stage, outcome and safe retry behaviour. |
+| OPS-002 | P0 | Logs shall avoid secrets and unnecessary personal or document content. |
+| OPS-003 | P1 | The platform shall expose health, metrics, structured logs and trace correlation. |
+| OPS-004 | P1 | Backup and restore shall be tested, not merely configured. |
+| OPS-005 | P1 | Release procedures shall support rollback and data migration safety. |
+| OPS-006 | P1 | Search indexes and other derived projections shall be rebuildable from authoritative records. |
+| OPS-007 | P2 | Performance, availability, recovery, retention and service objectives shall be quantified before production. |
+| OPS-008 | P2 | The system shall support capacity planning for storage, conversion, media, search and AI cost. |
+| OPS-009 | P2 | Upgrade compatibility shall be tested for core schemas, domain packs and transformation adapters. |
+| OPS-010 | P3 | Restricted-network and air-gapped deployment profiles may be supported after operational assessment. |
+
+## 14. Acceptance evidence
+
+No requirement is Verified without evidence. Evidence may include:
+
+- Test case and result.
+- Contract validation report.
+- Threat model and security test.
+- Accessibility audit with manual evaluation.
+- Transformation fixture and fidelity report.
+- Recovery exercise result.
+- Performance/load test.
+- Domain-pack conformance report.
+- Migration/portability exercise.
+- Approved human acceptance record.
+
+## Related documents
+
+- [Master Architecture](../architecture/MASTER-ARCHITECTURE.md)
+- [Platform Structural Tree](../architecture/PLATFORM-STRUCTURAL-TREE.md)
+- [Universal Feature Catalogue](UNIVERSAL-FEATURE-CATALOGUE.md)
+- [Traceability Matrix](TRACEABILITY-MATRIX.md)
+- [Master Implementation Plan](../roadmap/MASTER-IMPLEMENTATION-PLAN.md)
