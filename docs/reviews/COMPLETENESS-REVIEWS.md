@@ -48,11 +48,11 @@
 | Check | Result |
 |---|---|
 | PUBLORE ownership stated consistently | Pass |
-| MavenMeeM Admin ownership stated consistently | Pass |
-| AcademyOS ownership stated consistently | Pass |
+| External Identity and Commercial Platform ownership stated consistently | Pass |
+| Optional Research Intelligence Service ownership stated consistently | Pass |
 | No direct cross-system DB access rule present | Pass |
-| AcademyOS independence rule present | Pass |
-| No MavenMeeM/AcademyOS internals invented | Pass |
+| Optional Research Intelligence Service independence rule present | Pass |
+| No external platform and research-intelligence services internals invented | Pass |
 
 **Findings:** Boundaries repeated consistently across charter, manifesto, technical foundation, integrations, security, and roadmap.  
 **Disposition:** Pass.
@@ -129,8 +129,8 @@
 |---|---|
 | Interface-only rule explicit | Pass |
 | System boundary matrix present | Pass |
-| MavenMeeM/Admin conceptual contract present | Pass |
-| AcademyOS optional contract present | Pass |
+| External Identity and Commercial Platform conceptual contract present | Pass |
+| Optional Research Intelligence Service optional contract present | Pass |
 | Failure modes/fallbacks defined | Pass |
 | Security requirements for integrations defined | Pass |
 | No internal DB assumptions made | Pass |
@@ -145,7 +145,7 @@
 | Check | Result |
 |---|---|
 | Security principles defined | Pass |
-| Identity boundary with MavenMeeM Admin clear | Pass |
+| Identity boundary with External Identity and Commercial Platform clear | Pass |
 | Privacy baseline defined | Pass |
 | Audit events listed | Pass |
 | Secure content handling defined | Pass |
@@ -197,14 +197,14 @@
 
 | Gap ID | Finding | Source review | Severity | Disposition | Rationale / next action |
 |---|---|---|---|---|---|
-| G-001 | MavenMeeM Admin interface contract not confirmed | 7 | Medium | Deferred | External system; requires confirmed read-only assessment and approved interface spec (OD-003). |
-| G-002 | AcademyOS interface contract not confirmed | 7 | Medium | Deferred | Optional integration; requires confirmed read-only assessment and approved interface spec (OD-004). Must not block core publishing. |
+| G-001 | External Identity and Commercial Platform interface contract not confirmed | 7 | Medium | Deferred | External system; requires confirmed read-only assessment and approved interface spec (OD-003). |
+| G-002 | Optional Research Intelligence Service interface contract not confirmed | 7 | Medium | Deferred | Optional integration; requires confirmed read-only assessment and approved interface spec (OD-004). Must not block core publishing. |
 | G-003 | Implementation stack not selected | 9 | Low (for foundation) | Deferred | Stack decision is Phase 1 (OD-002). Foundation remains stack-agnostic. |
 | G-004 | Deployment target not selected | 9 | Low | Deferred | Depends on operational/commercial constraints (OD-005). |
 | G-005 | Domain pack priority order not decided | 6 | Low | Deferred | Product prioritisation needed (OD-006). Recommendation recorded. |
 | G-006 | Licence not selected | 10 | Medium | Deferred | Requires owner/legal decision (OD-001). No licence grant added. |
 | G-007 | No machine-readable schemas yet (JSON Schema/YAML manifests) | 4,5,6 | Low | Deferred | Appropriate for Phase 1; conceptual schemas are defined. |
-| G-008 | No confirmed read-only assessments of MavenMeeM Admin/AcademyOS repos | 2,7 | Medium | Deferred | Access not available in this phase; boundaries documented as constraints. |
+| G-008 | No confirmed read-only assessments of External Identity and Commercial Platform/Optional Research Intelligence Service repos | 2,7 | Medium | Deferred | Access not available in this phase; boundaries documented as constraints. |
 | G-009 | Accessibility/legal jurisdiction specifics not tailored | 8 | Low | Deferred | Must be handled during implementation/deployment planning for target jurisdictions. |
 | G-010 | README does not list every foundation doc | 10 | Very low | Accepted | README preserved per instruction and remains accurate; AGENTS.md provides full layout and docs are discoverable under `docs/`. |
 
