@@ -28,6 +28,23 @@ Requirement status:
 
 The catalogue records proposed requirements, not a claim that they have been implemented.
 
+### Architecture and boundary requirements (ARC)
+
+| ID | Priority | Requirement |
+|---|---|---|
+| ARC-001 | P0 | The canonical structured content model shall be the managed source of truth; output files shall be derived artefacts unless explicitly designated as authoritative imports. |
+| ARC-002 | P0 | Transformations shall preserve semantic and structural roles wherever the target format supports them. |
+| ARC-003 | P0 | Unsupported or lossy transformations shall report the affected features and fidelity dimensions. |
+| ARC-004 | P0 | Industry-specific variation shall be delivered through versioned domain packs and governed configuration rather than uncontrolled core forks. |
+| ARC-005 | P0 | Every bounded context shall declare data ownership, authoritative records and non-ownership boundaries. |
+| ARC-006 | P0 | Cross-system communication shall use documented, versioned and authorised contracts; direct access to another system's private database is prohibited. |
+| ARC-007 | P0 | Optional AI and external intelligence services shall not be required for ordinary authoring, transformation or publishing. |
+| ARC-008 | P0 | Security controls, tenant boundaries and non-overridable policy constraints shall apply to every module and domain pack. |
+| ARC-009 | P0 | Human and automated decisions affecting authoritative content shall be attributable, reviewable and governed by policy. |
+| ARC-010 | P0 | Content, assets, metadata, relationships, revisions and provenance shall be exportable through documented portability packages. |
+| ARC-011 | P0 | Modules shall expose explicit contracts and dependencies; separate deployment services shall be created only when justified by operational evidence. |
+| ARC-012 | P1 | Claims of standards compatibility, accessibility, compliance, fidelity or performance shall be supported by scoped evidence and versioned tests. |
+
 ## 2. Product and user requirements
 
 | ID | Priority | Requirement |
@@ -300,7 +317,17 @@ The catalogue records proposed requirements, not a claim that they have been imp
 | CMM-007 | P2 | Organisations shall be able to configure community features by publication, audience and jurisdiction. |
 | CMM-008 | P1 | Engagement analytics shall be privacy-aware, configurable and distinguish aggregated metrics from identifiable activity. |
 
-## 21. Acceptance evidence
+## 21. Quality evidence requirements
+
+| ID | Priority | Requirement |
+|---|---|---|
+| QUA-001 | P0 | Validation results shall identify the rule/profile version, severity, affected content location, outcome and timestamp. |
+| QUA-002 | P1 | Quality reports shall provide actionable findings and distinguish errors, warnings, informational notices and unsupported features. |
+| QUA-003 | P0 | Validation and quality checks shall not silently modify authoritative content. Suggested corrections require an explicit revision action. |
+| QUA-004 | P1 | Critical parsers, mappings, renderers, workflows and domain packs shall have versioned regression fixtures. |
+| QUA-005 | P1 | Quality evidence shall be retained with the relevant transformation, submission or publication release where required by policy. |
+
+## 22. Acceptance evidence
 
 No requirement is Verified without evidence. Evidence may include:
 
