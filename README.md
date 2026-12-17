@@ -63,9 +63,15 @@ The repository contains the documentation-first foundation: product manifesto, r
 
 **No production application code, database implementation, migrations, runtime integrations or deployment has been authorised in the current foundation phase.**
 
+## Public information boundary
+
+This repository is intentionally limited to globally relevant, public-facing product information. Private ecosystem relationships, domestic project references, internal integration plans, local environment details and confidential operational information belong in a separate private workspace. See the [public/private documentation boundary](docs/PUBLIC-PRIVATE-BOUNDARY.md) and the mandatory [publication review checklist](docs/governance/PUBLICATION-REVIEW.md).
+
 ## Repository guide
 
 - [Project charter](docs/PROJECT-CHARTER.md)
+- [Public/private documentation boundary](docs/PUBLIC-PRIVATE-BOUNDARY.md)
+- [Public documentation publication review](docs/governance/PUBLICATION-REVIEW.md)
 - [A–Z manifesto](docs/manifesto/PUBLORE-MANIFESTO-A-Z.md)
 - [Research landscape](docs/research/RESEARCH-LANDSCAPE.md)
 - [Technical foundation](docs/foundation/TECHNICAL-FOUNDATION.md)
