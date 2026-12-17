@@ -103,6 +103,8 @@ Project charter and documentation-first boundary accepted.
 - Tenant context and authorisation enforcement.
 - Audit and provenance events.
 - Portable document package specification.
+- Tenant, organisation and workspace/project scope model.
+- Workspace lifecycle, collaboration scope and explicit cross-workspace sharing.
 
 ### Proof points
 
@@ -113,6 +115,7 @@ Project charter and documentation-first boundary accepted.
 - Export and re-import a complete package.
 - Enforce tenant isolation.
 - Rebuild derived projections from authoritative records.
+- Create, close and archive a workspace without crossing tenant boundaries.
 
 ### Exit gate
 
@@ -175,6 +178,8 @@ A user can create, review, approve, publish, correct and export a publication en
 - Checksums and provenance.
 - Failure reporting and retry.
 - Regression fixture library.
+- Source-system inventory, migration dry-run, mapping rehearsal and reconciliation reports.
+- Verified redaction and controlled disclosure across selected import/export profiles.
 
 ### Exit gate
 
@@ -243,6 +248,8 @@ Candidate scope:
 - Policy and retention profiles.
 - Legal hold.
 - Rights and consent management.
+- Secure redaction requests, reviewer authorisation and verified disclosure packages.
+- Workspace closure, transfer and retention enforcement.
 - Data residency and tenant key options.
 - Backup and tested restore.
 - Disaster recovery exercises.
@@ -262,6 +269,7 @@ Operational runbooks, recovery evidence, threat-model updates and deployment acc
 Candidate scope:
 
 - Optional AI provider adapters.
+- Prompt-injection-resistant document and retrieval handling, scoped tool access and adversarial evaluation.
 - Local/private model support where justified.
 - AI evaluation harness.
 - Citation/reference assistance.
@@ -299,6 +307,10 @@ Candidate scope, each requiring a separate business and technical case:
 | Security and privacy | Threat model, least privilege, tenant isolation, data classification |
 | Quality | Unit, contract, integration, regression and acceptance tests |
 | Transformation fidelity | Per-format fixtures and loss reporting |
+| Migration and exit | Source inventory, dry-run, idempotency, reconciliation and complete portability packages |
+| Workspace and collaboration | Tenant/org/workspace separation, scope enforcement and sharing review |
+| Redaction and disclosure | Residual-content checks for hidden text, OCR, assets, metadata and rendered outputs |
+| AI content safety | Prompt-injection separation, scoped tools and adversarial fixtures |
 | Accessibility and globalisation | RTL, Unicode, language, keyboard and assistive-technology tests |
 | Domain pack governance | Manifest, version, dependencies, conformance and upgrade tests |
 | Data portability | Export, import, checksums and migration tests |
