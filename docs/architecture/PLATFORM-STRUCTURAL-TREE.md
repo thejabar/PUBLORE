@@ -230,13 +230,31 @@ IDs are stable traceability identifiers. Do not rename an ID merely because a fo
     |   +-- COM-060 Sensitive-content minimisation
     |
     +-- 20 TRUST, SAFETY AND MODERATION (TRU-000)
-        +-- TRU-010 Content and account reporting
-        +-- TRU-020 Abuse/spam signal intake
-        +-- TRU-030 Moderation queues and assignment
-        +-- TRU-040 Policy-based actions and restrictions
-        +-- TRU-050 Appeals and reinstatement
-        +-- TRU-060 Transparency and moderator audit
-        +-- TRU-070 Risk-based automation with human oversight
+    |   +-- TRU-010 Content and account reporting
+    |   +-- TRU-020 Abuse/spam signal intake
+    |   +-- TRU-030 Moderation queues and assignment
+    |   +-- TRU-040 Policy-based actions and restrictions
+    |   +-- TRU-050 Appeals and reinstatement
+    |   +-- TRU-060 Transparency and moderator audit
+    |   +-- TRU-070 Risk-based automation with human oversight
+    |
+    +-- 21 FORMS AND DATA CAPTURE (FRM-000)
+    |   +-- FRM-010 Form schema and version registry
+    |   +-- FRM-020 Form builder and reusable field components
+    |   +-- FRM-030 Conditional logic and validation
+    |   +-- FRM-040 Submission capture and workflow routing
+    |   +-- FRM-050 Consent, privacy and data classification
+    |   +-- FRM-060 Submission review and export
+    |   +-- FRM-070 Anti-spam and abuse controls
+    |
+    +-- 22 COMMUNITY AND AUDIENCE (CMM-000)
+        +-- CMM-010 Author/publication following
+        +-- CMM-020 Comments and anchored discussion
+        +-- CMM-030 Reactions, bookmarks and reading lists
+        +-- CMM-040 Audience subscriptions and membership references
+        +-- CMM-050 Community spaces and discussion threads
+        +-- CMM-060 Moderation and reporting integration
+        +-- CMM-070 Engagement preferences and notifications
 
 ## 3. Logical dependency tree
 
@@ -321,7 +339,9 @@ The following is the intended structure when implementation is separately author
     |   +-- digital-assets/              (DAM-000)
     |   +-- knowledge-discovery/         (KNO-000)
     |   +-- notifications/               (COM-000)
-    |   +-- trust-safety-moderation/     (TRU-000)
+        |   +-- trust-safety-moderation/     (TRU-000)
+    |   +-- forms-data-capture/          (FRM-000)
+    |   +-- community-audience/          (CMM-000)
     |   +-- domain-packs/                (DOM-000)
     |   +-- intelligence/                (INT-000)
     |   +-- rights-records/              (RGT-000)
@@ -338,7 +358,9 @@ The following is the intended structure when implementation is separately author
     |   +-- audit-provenance/
     |   +-- integration-gateway/
     |   +-- notification-delivery/
-    |   +-- abuse-prevention-controls/
+        |   +-- abuse-prevention-controls/
+    |   +-- form-validation/
+    |   +-- community-policy-adapters/
     |
     +-- contracts/
     |   +-- public-api/
@@ -429,6 +451,8 @@ Each test uses a stable identifier:
 - MIG-xxxx: migration test.
 - MOD-xxxx: moderation and appeal test.
 - NOT-xxxx: notification and delivery test.
+- FRM-xxxx: form definition and data capture test.
+- CMM-xxxx: community and audience capability test.
 - UAT-xxxx: user acceptance test.
 
 Tests must trace to requirement IDs in the [Traceability Matrix](../specifications/TRACEABILITY-MATRIX.md).
