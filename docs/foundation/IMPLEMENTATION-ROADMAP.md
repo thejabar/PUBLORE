@@ -9,7 +9,7 @@
 - No phase starts without explicit approval recorded in the decision log.
 - Each phase has entry criteria, deliverables, and exit gate.
 - Boundaries are non-negotiable unless changed by recorded decision.
-- Ordinary publishing independence from AcademyOS must be preserved in every phase.
+- Ordinary publishing independence from Optional Research Intelligence Service must be preserved in every phase.
 
 ## Phase map
 
@@ -43,8 +43,8 @@
 
 **Work (planning/spec, still limited code unless separately approved):**
 - select implementation stack (OD-002)
-- define MavenMeeM Admin interface contract (OD-003)
-- define AcademyOS optional interface contract (OD-004)
+- define External Identity and Commercial Platform interface contract (OD-003)
+- define Optional Research Intelligence Service optional interface contract (OD-004)
 - define canonical schema version 0.1
 - define MVP content types and workflow
 - define deployment target (OD-005)
@@ -69,12 +69,12 @@
 - workflow: draft -> review -> approve -> publish
 - basic search/listing
 - audit log
-- integration stub/contract for MavenMeeM Admin authorisation context
+- integration stub/contract for External Identity and Commercial Platform authorisation context
 
 **Explicitly out of MVP unless approved:**
 - full peer-review system
 - billing integration
-- AcademyOS integration
+- Optional Research Intelligence Service integration
 - real-time collaborative editing
 - advanced AI enrichment
 
@@ -106,7 +106,7 @@
 **Goal:** add optional intelligence and operational maturity.
 
 **Deliverables (candidate):**
-- optional AcademyOS integration
+- optional Optional Research Intelligence Service integration
 - content health dashboards
 - metadata suggestions and related-content signals
 - OAI-PMH/feeds/identifier integrations as approved
@@ -125,7 +125,7 @@
 | Content model | define | version | implement | extend | optimise |
 | Transformation | define | design | implement MVP | expand | optimise |
 | Workflow/publishing | define | design | implement MVP | expand | optimise |
-| Integrations | boundaries | contracts | Admin stub/contract | expand | AcademyOS optional |
+| Integrations | boundaries | contracts | Admin stub/contract | expand | Optional Research Intelligence Service optional |
 | Security/governance | define | threat model | baseline controls | harden | audit/scale |
 | Operations | define | plan | basic runbooks | staging/prod | HA/SLO |
 
@@ -142,8 +142,8 @@
 
 ## Dependencies
 
-- Confirmed MavenMeeM Admin interface contract for real auth/permissions integration.
-- Confirmed AcademyOS interface contract for optional intelligence integration.
+- Confirmed External Identity and Commercial Platform interface contract for real auth/permissions integration.
+- Confirmed Optional Research Intelligence Service interface contract for optional intelligence integration.
 - Licensing decision before any public distribution.
 - Security review before production.
 
