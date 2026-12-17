@@ -240,7 +240,33 @@ The catalogue records proposed requirements, not a claim that they have been imp
 | TRU-008 | P2 | The system shall support transparency reporting and aggregate moderation metrics without exposing reporters or private cases. |
 | TRU-009 | P2 | Coordinated abuse, repeat violations and ban evasion signals may be recorded with privacy and proportionality controls. |
 
-## 16. Acceptance evidence
+## 16. Forms and structured data capture requirements
+
+| ID | Priority | Requirement |
+|---|---|---|
+| FORM-001 | P1 | Authorised users shall be able to define versioned, schema-driven forms for structured information capture. |
+| FORM-002 | P1 | Forms shall support typed fields, required/optional rules, constraints, conditional logic and accessible labels. |
+| FORM-003 | P1 | Every accepted submission shall identify the exact form version and validation result used. |
+| FORM-004 | P1 | Form submissions shall be linkable to workflow instances and canonical content records without conflating form definitions with submitted data. |
+| FORM-005 | P0 | Forms and submissions shall support data classification, consent/privacy evidence and explicit access controls. |
+| FORM-006 | P2 | Authorised users shall be able to review, export and retain submissions according to configured policy. |
+| FORM-007 | P1 | Retention, deletion and legal-hold policies shall apply to form submissions and attached files. |
+| FORM-008 | P1 | Public forms shall use proportionate spam and abuse controls. |
+
+## 17. Community and audience requirements
+
+| ID | Priority | Requirement |
+|---|---|---|
+| CMM-001 | P2 | Users may follow authors, publications and topics subject to privacy and notification preferences. |
+| CMM-002 | P1 | Publications may enable comments and anchored discussion with visibility and moderation controls. |
+| CMM-003 | P2 | Community features may support reactions, bookmarks, reading lists and discussion spaces. |
+| CMM-004 | P2 | Audience subscriptions and membership references shall use explicit entitlement contracts and shall not create an unapproved payment or billing authority. |
+| CMM-005 | P1 | Community content shall support reporting, moderation, appeal and retention through the trust/safety workflow. |
+| CMM-006 | P1 | Community interactions shall not grant access to restricted source content or reveal private author/reviewer data. |
+| CMM-007 | P2 | Organisations shall be able to configure community features by publication, audience and jurisdiction. |
+| CMM-008 | P1 | Engagement analytics shall be privacy-aware, configurable and distinguish aggregated metrics from identifiable activity. |
+
+## 18. Acceptance evidence
 
 No requirement is Verified without evidence. Evidence may include:
 
