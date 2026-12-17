@@ -48,14 +48,14 @@ Traceability direction:
 | P | Publishing with purpose | PUB-001 to PUB-013, CMM-001, CMM-004, CMM-007, WKS-002, WKS-004 | PUB, WFL, CORE, CMM, WKS | FEA-050 to FEA-061, FEA-200, FEA-204 to FEA-206, FEA-209, FEA-212 | IT, SEC, UAT, CMM, WKS | Phase 2–4 |
 | Q | Quality you can verify | TRN-003, TRN-004, TRN-009, TRN-015, OPS-001, MIG-005, GOV-008, SEC-013 | VAL, TRN, OBS, MIG, RGT | FEA-043, FEA-044, FEA-218, FEA-223 to FEA-225 | FID, PERF, UAT, MIG, RED | Phase 1–4 |
 | R | Reuse without chaos | DAT-008, DAT-011 | CORE, CNT, KNO, WKS | FEA-005, FEA-023, FEA-041, FEA-210, FEA-212 | UT, IT, MIG | Phase 2–4 |
-| S | Security and privacy | SEC-001 to SEC-013, GOV-003 to GOV-008, COM-005, TRU-001 to TRU-009, FORM-005 to FORM-008, CMM-005, CMM-006, CMM-008, WKS-003 to WKS-006, MIG-006 | OPS, RGT, EXT, COM, TRU, FRM, CMM, WKS, MIG, all domains | FEA-120 to FEA-128, FEA-160, FEA-170 to FEA-177, FEA-190 to FEA-196, FEA-200 to FEA-208, FEA-213, FEA-221 to FEA-225 | SEC, TEN, audit, MOD, NOT, FRM, CMM, WKS, RED | Phase 1–4 |
+| S | Security and privacy | SEC-001 to SEC-013, GOV-003 to GOV-008, AI-009, COM-005, TRU-001 to TRU-009, FORM-005 to FORM-008, CMM-005, CMM-006, CMM-008, WKS-003 to WKS-006, MIG-006 | OPS, RGT, EXT, COM, TRU, FRM, CMM, WKS, MIG, all domains | FEA-120 to FEA-128, FEA-160, FEA-170 to FEA-177, FEA-190 to FEA-196, FEA-200 to FEA-208, FEA-213, FEA-221 to FEA-226 | SEC, TEN, audit, MOD, NOT, FRM, CMM, WKS, RED | Phase 1–4 |
 | T | Transformation as a core capability | TRN-001 to TRN-015, MIG-002 to MIG-005, GOV-008, SEC-013 | ING, TRN, VAL, CORE, MIG, RGT | FEA-030 to FEA-046, FEA-215 to FEA-218, FEA-221 to FEA-225 | FID, CT, PERF, MIG, RED | Phase 1–4 |
 | U | Universal, not generic | DOM-001 to DOM-009, FR-001, FR-002, WKS-001, WKS-007 | DOM, CORE, WFL, VAL, WKS | FEA-110 to FEA-118, FEA-209 to FEA-214 | Domain conformance, WKS | Phase 1–4 |
 | V | Versioning with honesty | DAT-002, PUB-002, PUB-010, WKS-005, MIG-003 | CORE, PUB, EDT, AUD, WKS, MIG | FEA-007, FEA-054, FEA-058, FEA-214, FEA-216 | UT, IT, MIG | Phase 1–4 |
 | W | Workflow that fits reality | WFL-001 to WFL-005, COM-001 to COM-007, FORM-003, FORM-004, WKS-002, WKS-006, MIG-001 | WFL, EDT, PUB, COM, FRM, WKS, MIG | FEA-070 to FEA-079, FEA-141 to FEA-146, FEA-193, FEA-194, FEA-211, FEA-214 to FEA-218 | IT, UAT, SEC, NOT, FRM, WKS, MIG | Phase 1–4 |
 | X | eXchange through contracts | INT-001 to INT-009, MIG-001 to MIG-008 | EXT, CORE, OPS, MIG | FEA-150 to FEA-159, FEA-215 to FEA-220 | CT, IT, MIG, resilience | Phase 1–4 |
 | Y | Yield for every audience | FR-001, FR-008, FR-011, OPS-007 to OPS-010, CMM-001, CMM-007, FORM-001, WKS-002 | EXP, OPS, OBS, DOM, CMM, FRM, WKS | FEA-090 to FEA-096, FEA-160 to FEA-169, FEA-190 to FEA-208, FEA-209 to FEA-214 | UAT, PERF, OPS, FRM, CMM, WKS | Phase 2–4 |
-| Z | Zeal for clarity | GOV-001, OPS-001 to OPS-003, TRN-009, COM-003, TRU-002, FORM-003, CMM-005, MIG-008, SEC-013 | EXP, VAL, OBS, GOV, COM, TRU, FRM, CMM, MIG, RGT | FEA-043, FEA-136, FEA-164, FEA-170 to FEA-177, FEA-190 to FEA-225 | UAT, documentation, audit, MOD, NOT, FRM, CMM, MIG, RED | All phases |
+| Z | Zeal for clarity | GOV-001, OPS-001 to OPS-003, TRN-009, COM-003, TRU-002, FORM-003, CMM-005, MIG-008, SEC-013 | EXP, VAL, OBS, GOV, COM, TRU, FRM, CMM, MIG, RGT | FEA-043, FEA-136, FEA-164, FEA-170 to FEA-177, FEA-190 to FEA-226 | UAT, documentation, audit, MOD, NOT, FRM, CMM, MIG, RED | All phases |
 
 ## 3. Requirement-to-module assignment
 
@@ -88,9 +88,10 @@ Tests use the following prefixes:
 | FID | Transformation fidelity |
 | A11Y | Accessibility |
 | PERF | Performance |
-| MIG | Migration/portability |
 | UAT | User acceptance |
 | OPS | Operational recovery |
+| WKS | Workspace and project scope |
+| RED | Redaction and disclosure verification |
 
 Example: requirement TRN-003 is verified by FID tests that intentionally import documents containing unsupported constructs and confirm the loss ledger lists them. A test must identify fixtures, expected result and evidence output.
 
@@ -105,9 +106,6 @@ Example: requirement TRN-003 is verified by FID tests that intentionally import 
 | RED | RGT-000, TRN-000, VAL-000, PUB-000, DAM-000 |
 | FORM | FRM-000, CORE-000, WFL-000, RGT-000 |
 | CMM | CMM-000, TRU-000, COM-000, PUB-000, AUT-000 |
-| WKS | WKS-000, CORE-000, WFL-000, AUT-000, OPS-000 |
-| MIG | MIG-000, ING-000, TRN-000, CORE-000, RGT-000 |
-| RED | RGT-000, TRN-000, VAL-000, PUB-000, DAM-000 |
 
 ## 6. Work-package traceability
 
