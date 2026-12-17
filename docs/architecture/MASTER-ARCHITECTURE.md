@@ -124,9 +124,8 @@ Contains user outcomes and bounded contexts:
 - Digital asset management.
 - Domain-pack configuration.
 - Licensing and rights records.
-- Notification orchestration.
-- Analytics and reporting.
 - Notification and communication orchestration.
+- Analytics and reporting.
 - Trust, safety, content moderation and appeals.
 - Integration management.
 
@@ -376,7 +375,13 @@ Potential deployment profiles:
 
 Deployment profile selection is an open decision. No vendor or hosting target is selected here.
 
-## 17. Resilience and failure behaviour
+## 17. Notifications and trust/safety architecture
+
+Notifications are workflow outputs, not ad hoc messages from arbitrary modules. The notification context must respect channel preferences, consent, quiet hours, tenant policy and data sensitivity. Sensitive content must not be placed in insecure notification subjects, previews or payloads. Delivery must be retryable, deduplicated and auditable. Channel providers remain replaceable adapters.
+
+Public publishing requires abuse reporting, moderation queues, rate controls, escalation, appeal and attributable action history. Automated classifiers may assist triage, but high-impact restrictions require a defined human-review policy. Moderation policy is versioned and may be configured by publication/domain only within core safety constraints.
+
+## 18. Resilience and failure behaviour
 
 | Failure | Required behaviour |
 |---|---|
@@ -387,9 +392,11 @@ Deployment profile selection is an open decision. No vendor or hosting target is
 | External identity unavailable | Deny protected operations; allow only explicitly approved anonymous/public reads |
 | External identifier service unavailable | Queue/retry lookup; preserve manual review path where permitted |
 | Event delivery fails | Use outbox/retry and idempotent consumers |
+| Notification provider unavailable | Queue safely, apply retry/dead-letter policy and expose delivery status; do not block the core workflow |
+| Moderation automation unavailable | Route to a manual queue or safe default; do not automatically publish reported content |
 | Backup restore fails | Stop release and investigate; do not claim recoverability without test evidence |
 
-## 18. Architecture quality attributes
+## 19. Architecture quality attributes
 
 Every quality attribute must have a measurable target before implementation. Do not invent numeric SLOs at this stage.
 
@@ -406,7 +413,7 @@ Required quality scenarios:
 - Maintainability and upgrade compatibility.
 - Cost transparency for storage, rendering, AI and distribution.
 
-## 19. Explicit non-goals for the first architecture baseline
+## 20. Explicit non-goals for the first architecture baseline
 
 - Not every industry pack ships in the first release.
 - Not every document format must be losslessly interchangeable.
@@ -417,7 +424,7 @@ Required quality scenarios:
 - Not an identity, billing, ERP, LMS or records platform replacement.
 - Not a commitment to federation, blockchain, digital signatures or public APIs before threat and business evaluation.
 
-## 20. Architecture review exit criteria
+## 21. Architecture review exit criteria
 
 This architecture is ready for a human design review when:
 
