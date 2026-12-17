@@ -27,7 +27,7 @@ A **domain pack** is a configurable bundle that adapts the PUBLORE core to a spe
 - Modify core source code (in future implementation it should be configuration/extension, not fork).
 - Bypass governance, audit, or validation controls.
 - Require direct access to another system's internal database.
-- Make ordinary publishing depend on AcademyOS.
+- Make ordinary publishing depend on Optional Research Intelligence Service.
 - Claim ownership of identity/billing/commercial administration.
 
 ## Pack manifest (conceptual)
@@ -75,7 +75,7 @@ The manifest format is illustrative; final schema is an implementation decision.
 | Enterprise Knowledge | companies, teams | policies, SOPs, knowledge base articles, reports | High value; tests non-academic universality |
 | Public Sector Information | agencies, municipalities | notices, regulations, public reports, forms guidance | Tests accessibility/governance demands |
 | Education Publishing | schools, training orgs | lessons, modules, assessments, course materials | Tests structured reuse and packaging |
-| Research Outputs & Reports | institutes, think tanks | reports, datasets descriptions, briefs | Adjacent to academic; must not require AcademyOS |
+| Research Outputs & Reports | institutes, think tanks | reports, datasets descriptions, briefs | Adjacent to academic; must not require Optional Research Intelligence Service |
 
 Priority order is an open decision (OD-006).
 
