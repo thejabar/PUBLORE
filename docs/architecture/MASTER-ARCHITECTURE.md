@@ -125,8 +125,10 @@ Contains user outcomes and bounded contexts:
 - Domain-pack configuration.
 - Licensing and rights records.
 - Notification and communication orchestration.
-- Analytics and reporting.
 - Trust, safety, content moderation and appeals.
+- Schema-driven forms and structured data capture.
+- Community, audience engagement and membership references.
+- Analytics and reporting.
 - Integration management.
 
 ### 6.4 Content intelligence and transformation layer
@@ -200,6 +202,8 @@ The search index, cache and derived output store are not authoritative sources. 
 | BC-16 | Operations | Health, jobs, telemetry, retention execution | Product domain policy definitions |
 | BC-17 | Notifications and Communication | Notification orchestration, channel preferences, delivery status and templates | Identity credentials, unrestricted external messaging |
 | BC-18 | Trust, Safety and Moderation | Reports, abuse signals, moderation actions, appeals and transparency records | Unreviewable or unappealable automated decisions |
+| BC-19 | Forms and Data Capture | Versioned form definitions, submission records, validation and consent evidence | Unbounded storage of sensitive data or legal-basis determinations |
+| BC-20 | Community and Audience | Follows, comments, reactions, reading lists, discussion spaces and membership references | Payment ledgers, identity credentials or unmoderated public access |
 
 ## 8. Canonical content lifecycle
 
@@ -375,13 +379,25 @@ Potential deployment profiles:
 
 Deployment profile selection is an open decision. No vendor or hosting target is selected here.
 
-## 17. Notifications and trust/safety architecture
+## 17. Forms and structured data capture
+
+Forms are schema-driven instruments for collecting structured information. A form definition is versioned separately from its submissions. Each submission records the form version, submitter context where available, consent/privacy evidence where required, validation outcome and workflow route.
+
+Form fields must support data type, constraints, conditional visibility, required/optional status, locale, accessibility labels, sensitivity classification and retention policy. Submissions may create or link canonical content records, but a form definition is not itself the submitted record. Sensitive submissions must have explicit access, retention, export and deletion controls. Public forms must use anti-spam and abuse controls.
+
+## 18. Community and audience architecture
+
+Community capabilities may include following authors/publications, comments, anchored discussions, reactions, bookmarks, reading lists, community spaces and audience subscriptions. These capabilities are optional and configurable by publication or organisation.
+
+Community objects are separately governed records with author attribution, visibility, moderation status, retention and report/appeal history. Comments and reactions must never grant access to the underlying content. Membership or paid-access checks must use an approved external entitlement/payment contract; PUBLORE does not become a payment processor or external billing authority by default.
+
+## 19. Notifications and trust/safety architecture
 
 Notifications are workflow outputs, not ad hoc messages from arbitrary modules. The notification context must respect channel preferences, consent, quiet hours, tenant policy and data sensitivity. Sensitive content must not be placed in insecure notification subjects, previews or payloads. Delivery must be retryable, deduplicated and auditable. Channel providers remain replaceable adapters.
 
 Public publishing requires abuse reporting, moderation queues, rate controls, escalation, appeal and attributable action history. Automated classifiers may assist triage, but high-impact restrictions require a defined human-review policy. Moderation policy is versioned and may be configured by publication/domain only within core safety constraints.
 
-## 18. Resilience and failure behaviour
+## 20. Resilience and failure behaviour
 
 | Failure | Required behaviour |
 |---|---|
@@ -393,10 +409,12 @@ Public publishing requires abuse reporting, moderation queues, rate controls, es
 | External identifier service unavailable | Queue/retry lookup; preserve manual review path where permitted |
 | Event delivery fails | Use outbox/retry and idempotent consumers |
 | Notification provider unavailable | Queue safely, apply retry/dead-letter policy and expose delivery status; do not block the core workflow |
+| Form validation service unavailable | Fail closed for submission acceptance where validation is required; preserve draft data safely |
+| Community moderation unavailable | Apply configured safe mode, restrict high-risk public interactions and retain reports for review |
 | Moderation automation unavailable | Route to a manual queue or safe default; do not automatically publish reported content |
 | Backup restore fails | Stop release and investigate; do not claim recoverability without test evidence |
 
-## 19. Architecture quality attributes
+## 21. Architecture quality attributes
 
 Every quality attribute must have a measurable target before implementation. Do not invent numeric SLOs at this stage.
 
@@ -413,7 +431,7 @@ Required quality scenarios:
 - Maintainability and upgrade compatibility.
 - Cost transparency for storage, rendering, AI and distribution.
 
-## 20. Explicit non-goals for the first architecture baseline
+## 22. Explicit non-goals for the first architecture baseline
 
 - Not every industry pack ships in the first release.
 - Not every document format must be losslessly interchangeable.
@@ -424,7 +442,7 @@ Required quality scenarios:
 - Not an identity, billing, ERP, LMS or records platform replacement.
 - Not a commitment to federation, blockchain, digital signatures or public APIs before threat and business evaluation.
 
-## 21. Architecture review exit criteria
+## 23. Architecture review exit criteria
 
 This architecture is ready for a human design review when:
 
