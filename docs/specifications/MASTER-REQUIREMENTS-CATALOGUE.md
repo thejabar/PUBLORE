@@ -161,6 +161,7 @@ The catalogue records proposed requirements, not a claim that they have been imp
 | AI-006 | P2 | AI evaluations shall record model/provider versions, test sets and quality findings. |
 | AI-007 | P2 | High-impact or regulated decisions shall require human review unless a separately approved lawful policy states otherwise. |
 | AI-008 | P3 | The platform may support agentic workflow assistance with scoped tools, budgets, approvals and audit trails. |
+| AI-009 | P0 | Untrusted content, attachments and retrieved documents shall be treated as data rather than executable instructions; AI tools shall use scoped permissions, explicit tool approval and prompt-injection controls. |
 
 ## 10. Search, knowledge and discovery requirements
 
@@ -240,7 +241,40 @@ The catalogue records proposed requirements, not a claim that they have been imp
 | TRU-008 | P2 | The system shall support transparency reporting and aggregate moderation metrics without exposing reporters or private cases. |
 | TRU-009 | P2 | Coordinated abuse, repeat violations and ban evasion signals may be recorded with privacy and proportionality controls. |
 
-## 16. Forms and structured data capture requirements
+## 20. Controlled redaction and disclosure requirements
+
+| ID | Priority | Requirement |
+|---|---|---|
+| GOV-008 | P0 | Redaction shall create a governed derivative without altering or broadening access to the authoritative original. |
+| SEC-013 | P0 | Redaction verification shall check extracted text, OCR layers, images, annotations, comments, hidden metadata, embedded files and all relevant generated output formats before disclosure. |
+| TRN-015 | P0 | A failed or incomplete redaction verification shall block the disclosure/export operation and produce an auditable failure report. |
+
+## 16. Workspace and portfolio requirements
+
+| ID | Priority | Requirement |
+|---|---|---|
+| WKS-001 | P0 | PUBLORE shall distinguish tenant, organisation, workspace, project/case/programme and publication/collection concepts. |
+| WKS-002 | P1 | Authorised organisations shall be able to create workspace, project, case, programme or engagement containers using configurable profiles. |
+| WKS-003 | P1 | Workspace membership and role claims shall be obtained through approved identity/authorisation contracts; PUBLORE shall not manage external credentials. |
+| WKS-004 | P1 | Workspaces shall define content, asset, workflow and configuration scope without weakening tenant isolation. |
+| WKS-005 | P2 | Workspaces shall support reusable templates, lifecycle, closure, archival and transfer rules. |
+| WKS-006 | P1 | Cross-workspace sharing shall be explicit, policy-evaluated, limited in scope and auditable. |
+| WKS-007 | P2 | Workspace/project structures shall support domain-specific labels and hierarchies without changing core security boundaries. |
+
+## 17. Migration and portability requirements
+
+| ID | Priority | Requirement |
+|---|---|---|
+| MIG-001 | P0 | Every migration shall have an approved plan identifying source/target, scope, ownership, mappings, expected counts, dependencies and rollback/cutover approach. |
+| MIG-002 | P1 | Migration shall provide a read-only source inventory and dry-run before execution. |
+| MIG-003 | P1 | Mapping and transformation versions shall be recorded for every migrated object. |
+| MIG-004 | P0 | Migration jobs shall be resumable and idempotent where technically possible, with duplicate and conflict handling. |
+| MIG-005 | P0 | Migration shall reconcile record counts, checksums, relationships, metadata and sampled content before acceptance. |
+| MIG-006 | P0 | Importing from a source system shall not delete or mutate source records; source decommissioning requires separate explicit authorisation. |
+| MIG-007 | P1 | A complete exit package shall include content, metadata, assets, relationships, revisions, identifiers, rights, provenance and checksums. |
+| MIG-008 | P2 | Migration reports shall expose losses, unresolved references, errors, exceptions and acceptance status. |
+
+## 17. Forms and structured data capture requirements
 
 | ID | Priority | Requirement |
 |---|---|---|
@@ -253,7 +287,7 @@ The catalogue records proposed requirements, not a claim that they have been imp
 | FORM-007 | P1 | Retention, deletion and legal-hold policies shall apply to form submissions and attached files. |
 | FORM-008 | P1 | Public forms shall use proportionate spam and abuse controls. |
 
-## 17. Community and audience requirements
+## 18. Community and audience requirements
 
 | ID | Priority | Requirement |
 |---|---|---|
@@ -266,7 +300,7 @@ The catalogue records proposed requirements, not a claim that they have been imp
 | CMM-007 | P2 | Organisations shall be able to configure community features by publication, audience and jurisdiction. |
 | CMM-008 | P1 | Engagement analytics shall be privacy-aware, configurable and distinguish aggregated metrics from identifiable activity. |
 
-## 18. Acceptance evidence
+## 21. Acceptance evidence
 
 No requirement is Verified without evidence. Evidence may include:
 
