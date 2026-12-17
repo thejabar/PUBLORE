@@ -10,7 +10,7 @@
 
 This document defines ten independent review lenses for the proposed architecture. These are design reviews, not implementation tests, external audits, legal opinions or certifications.
 
-The reviews identify the questions and evidence required before architecture approval. A review cannot be marked fully Passed until its evidence exists.
+The reviews identify the questions and evidence required before architecture approval. A review cannot be marked fully Passed until its evidence exists. The added modules and controls expand the initial design scope and must be incorporated into P1 detailed design.
 
 ## 2. Review 1 - Product and user coverage
 
@@ -191,10 +191,14 @@ Checks:
 | ADG-010 | Federation/ActivityPub has operational moderation and abuse implications | P3 | Keep optional pending dedicated assessment |
 | ADG-011 | Executable extensions add supply-chain and sandbox risks | P3 | Keep packs declarative; defer executable SDK |
 | ADG-012 | Public/private and enterprise deployment support matrix not yet costed | P2 | Conduct operational and commercial feasibility study |
+| ADG-013 | Workspace, project, case and tenant semantics need a concrete scope and membership model | P1 | Specify the workspace hierarchy, ownership and sharing model without weakening tenant isolation |
+| ADG-014 | Migration/portability needs source inventory, dry-run, reconciliation and non-destructive cutover evidence | P1 | Specify migration package manifests, idempotency, checkpoints, reconciliation and cutover acceptance |
+| ADG-015 | Redaction requires multi-format verification beyond visual overlays | P1 | Define format-specific residual-content tests for extracted text, OCR, metadata, images, comments, attachments and rendered outputs |
+| ADG-016 | AI prompt-injection risks from imported/retrieved content need operational controls | P1 | Threat-model content-to-instruction boundaries, retrieval isolation, tool permissions, output validation and adversarial fixtures
 
 ## 13. Architecture review disposition
 
-**Disposition: Ready for owner review as a proposed architecture baseline; not approved for implementation. ADG-001 has been reconciled. Other listed P1/P2/P3 gaps remain open until their required evidence is produced.**
+**Disposition: Ready for owner review as a proposed architecture baseline; not approved for implementation. ADG-001 has been reconciled. ADG-013 to ADG-016 are newly identified P1 design tasks. Other listed P1/P2/P3 gaps remain open until their required evidence is produced.**
 
 The architecture has enough structure to conduct a formal product and architecture review. It is not yet a build-ready specification. The P1 gaps above must be resolved before implementation is considered.
 
