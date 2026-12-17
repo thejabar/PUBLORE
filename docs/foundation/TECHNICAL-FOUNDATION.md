@@ -15,7 +15,7 @@ This document describes the intended system shape, core components, and technica
 3. **Transformation-first.** Make import, normalisation, validation, enrichment, rendering, and export first-class.
 4. **Workflow-aware.** Model editorial and publishing lifecycles explicitly.
 5. **Integration-safe.** Use documented interfaces; no direct cross-system DB access.
-6. **Independent operation.** Ordinary publishing works without AcademyOS.
+6. **Independent operation.** Ordinary publishing works without Optional Research Intelligence Service.
 7. **Governable.** Support audit, permissions, retention, and policy enforcement.
 8. **Portable.** Avoid lock-in through documented models and standard formats.
 
@@ -23,7 +23,7 @@ This document describes the intended system shape, core components, and technica
 
 ```text
 +--------------------+        approved interface        +----------------------+
-|  MavenMeeM Admin   | <------------------------------> |        PUBLORE       |
+|  External Identity and Commercial Platform   | <------------------------------> |        PUBLORE       |
 | identity/auth/     |   identity/entitlements context  | content, workflow,   |
 | roles/permissions/ |                                  | transformation,      |
 | billing/commercial |                                  | publishing           |
@@ -32,14 +32,14 @@ This document describes the intended system shape, core components, and technica
                                                                    | approved interface (optional)
                                                                    v
                                                         +----------------------+
-                                                        |      AcademyOS       |
+                                                        |      Optional Research Intelligence Service       |
                                                         | research-intelligence|
                                                         +----------------------+
 
 External channels/formats: web, PDF, EPUB, HTML, DOCX, XML, Markdown, JSON, APIs, feeds, archives
 ```
 
-PUBLORE may also operate standalone (no AcademyOS) and in environments where MavenMeeM Admin provides identity/commercial services through an agreed contract.
+PUBLORE may also operate standalone (no Optional Research Intelligence Service) and in environments where External Identity and Commercial Platform provides identity/commercial services through an agreed contract.
 
 ## Core components (conceptual)
 
