@@ -187,7 +187,7 @@ Start with at least two contrasting profiles to prove universality:
 - Academic and Open Publishing.
 - Enterprise Knowledge and Controlled Documentation.
 
-Candidate profiles should exercise different metadata, workflow, access, output and retention needs without core forks.
+Candidate profiles should exercise different metadata, workflow, access, output and retention needs without core forks. Schema-driven forms and structured data capture should be tested as reusable capabilities across at least one academic intake and one enterprise process.
 
 ### Exit gate
 
@@ -207,6 +207,8 @@ Candidate scope:
 - Translation alignment.
 - WCAG 2.2 AA target verification.
 - Analytics and public discovery.
+- Follows, reading lists, comments, publication-scoped discussion and audience preferences.
+- External entitlement integration evaluation for member-only access.
 - SEO and feeds.
 
 ### Exit gate
@@ -302,6 +304,8 @@ Candidate scope, each requiring a separate business and technical case:
 | Data portability | Export, import, checksums and migration tests |
 | Documentation | Module specs, API contracts, decisions and operational runbooks |
 | Operations | Observability, backup, restore, capacity and incident response |
+| Trust and safety | Abuse reporting, moderation, appeals and notification privacy throughout public publishing |
+| Structured intake | Form schema, validation, consent, workflow routing and retention across domain packs |
 | Public disclosure | Publication review before public commits |
 
 ## 15. Release gates
