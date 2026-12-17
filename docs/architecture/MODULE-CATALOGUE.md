@@ -67,6 +67,8 @@ COM-000 and TRU-000 are additional modules recommended by the architecture revie
 - RGT supplies rights and retention decisions to owning workflows.
 - COM sends only notifications permitted by policy and user preferences.
 - TRU records moderation actions and appeals with attributable decision history.
+- FRM owns form definitions and submissions; it applies validation, data classification and retention policies before routing submissions.
+- CMM owns community interactions and audience relationships; moderation is delegated to TRU and notifications to COM.
 - MIG performs dry-run and verified migration operations; source deletion requires separate approval.
 
 ## 4. Cross-cutting services and capabilities
