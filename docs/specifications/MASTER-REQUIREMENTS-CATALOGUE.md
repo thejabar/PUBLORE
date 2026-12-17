@@ -241,7 +241,7 @@ The catalogue records proposed requirements, not a claim that they have been imp
 | TRU-008 | P2 | The system shall support transparency reporting and aggregate moderation metrics without exposing reporters or private cases. |
 | TRU-009 | P2 | Coordinated abuse, repeat violations and ban evasion signals may be recorded with privacy and proportionality controls. |
 
-## 20. Controlled redaction and disclosure requirements
+## 16. Controlled redaction and disclosure requirements
 
 | ID | Priority | Requirement |
 |---|---|---|
@@ -249,7 +249,7 @@ The catalogue records proposed requirements, not a claim that they have been imp
 | SEC-013 | P0 | Redaction verification shall check extracted text, OCR layers, images, annotations, comments, hidden metadata, embedded files and all relevant generated output formats before disclosure. |
 | TRN-015 | P0 | A failed or incomplete redaction verification shall block the disclosure/export operation and produce an auditable failure report. |
 
-## 16. Workspace and portfolio requirements
+## 17. Workspace and portfolio requirements
 
 | ID | Priority | Requirement |
 |---|---|---|
@@ -261,7 +261,7 @@ The catalogue records proposed requirements, not a claim that they have been imp
 | WKS-006 | P1 | Cross-workspace sharing shall be explicit, policy-evaluated, limited in scope and auditable. |
 | WKS-007 | P2 | Workspace/project structures shall support domain-specific labels and hierarchies without changing core security boundaries. |
 
-## 17. Migration and portability requirements
+## 18. Migration and portability requirements
 
 | ID | Priority | Requirement |
 |---|---|---|
@@ -274,7 +274,7 @@ The catalogue records proposed requirements, not a claim that they have been imp
 | MIG-007 | P1 | A complete exit package shall include content, metadata, assets, relationships, revisions, identifiers, rights, provenance and checksums. |
 | MIG-008 | P2 | Migration reports shall expose losses, unresolved references, errors, exceptions and acceptance status. |
 
-## 17. Forms and structured data capture requirements
+## 19. Forms and structured data capture requirements
 
 | ID | Priority | Requirement |
 |---|---|---|
@@ -287,7 +287,7 @@ The catalogue records proposed requirements, not a claim that they have been imp
 | FORM-007 | P1 | Retention, deletion and legal-hold policies shall apply to form submissions and attached files. |
 | FORM-008 | P1 | Public forms shall use proportionate spam and abuse controls. |
 
-## 18. Community and audience requirements
+## 20. Community and audience requirements
 
 | ID | Priority | Requirement |
 |---|---|---|
