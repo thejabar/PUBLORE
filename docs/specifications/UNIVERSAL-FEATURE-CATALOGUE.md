@@ -351,6 +351,7 @@ Maintain fixity checks, format identification, preservation events, export packa
 | FEA-223 | Hidden-content and metadata sanitisation | Foundation for regulated profiles | Include OCR, comments, embedded files and alternate layers |
 | FEA-224 | Multi-format redaction verification | Foundation for disclosure profiles | Block export if residual content is detected |
 | FEA-225 | Disclosure evidence package | Expansion | Redaction map, verifier version and output checksums |
+| FEA-226 | Prompt-injection-resistant content processing | Foundation | Treat retrieved/imported content as untrusted data; scoped tools and adversarial tests |
 
 ## 24. Feature selection rule
 
