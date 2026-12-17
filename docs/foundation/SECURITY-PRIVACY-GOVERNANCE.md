@@ -15,7 +15,7 @@
 
 ## Identity and access
 
-Identity/authentication is owned by MavenMeeM Admin. PUBLORE is responsible for:
+Identity and authentication may be delegated to an external identity provider through an approved contract. PUBLORE is responsible for:
 
 - enforcing authorisation on PUBLORE resources using approved identity/permission context;
 - mapping external roles/entitlements to PUBLORE actions;
