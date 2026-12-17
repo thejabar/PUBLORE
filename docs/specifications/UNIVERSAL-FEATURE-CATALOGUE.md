@@ -268,7 +268,33 @@ Allow a publication or organisation to simulate a workflow against sample scenar
 
 Maintain fixity checks, format identification, preservation events, export packages and verified restore exercises. Treat long-term access as a product capability, not a backup checkbox.
 
-## 17. Feature selection rule
+## 17. Trust, safety and moderation
+
+| Feature ID | Capability | Priority | Notes |
+|---|---|---|---|
+| FEA-170 | Report content, profile or publication | Release 1 candidate | Reporter privacy and evidence controls |
+| FEA-171 | Moderation queue and assignment | Release 1 candidate | Queue scope, priority and audit |
+| FEA-172 | Spam, bot and abuse throttling | Release 1 candidate | Proportionate and configurable |
+| FEA-173 | Policy-based warnings, restrictions and takedowns | Expansion | Reasoned, time-bound and appealable where appropriate |
+| FEA-174 | Appeals and reinstatement workflow | Expansion | Independent review where policy requires |
+| FEA-175 | Moderation transparency reporting | Expansion | Aggregate metrics without exposing private cases |
+| FEA-176 | Automated moderation assistance | Expansion | Human oversight for high-impact decisions |
+| FEA-177 | Repeat-abuse and coordinated-behaviour signals | Advanced | Privacy, accuracy and proportionality review |
+
+## 18. Notifications and communication
+
+| Feature ID | Capability | Priority | Notes |
+|---|---|---|---|
+| FEA-180 | Central notification orchestration | Release 1 candidate | Events from workflow and publishing modules |
+| FEA-181 | In-app and email delivery adapters | Release 1 candidate | Provider-independent |
+| FEA-182 | User channel preferences and consent | Release 1 candidate | Granular preferences and categories |
+| FEA-183 | Localised templates | Expansion | Versioned templates with preview |
+| FEA-184 | Retry, deduplication and delivery status | Release 1 candidate | Idempotency and dead-letter reporting |
+| FEA-185 | Quiet hours and notification scheduling | Expansion | Time zone and locale aware |
+| FEA-186 | Sensitive-content minimisation | Foundation | No leakage in previews or unauthorised channels |
+| FEA-187 | SMS and push adapters | Advanced | Enabled only where consent, provider and jurisdiction allow |
+
+## 19. Feature selection rule
 
 A feature cannot enter an implementation phase without:
 
