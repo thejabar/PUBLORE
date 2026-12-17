@@ -116,6 +116,7 @@ Example: requirement TRN-003 is verified by FID tests that intentionally import 
 | WP-08 Interoperability | EXT | INT | Versioned contracts and contract tests |
 | WP-09 Intelligence | INT | AI, KNO | Evaluation set, provenance and human approval |
 | WP-10 Enterprise operations | OPS, OBS | OPS, SEC | Backup restore, monitoring and recovery evidence |
+| WP-11 Trust, safety and communication | TRU, COM, WFL, PUB | TRU, COM, SEC, GOV | Report-to-resolution, appeals, notification consent and delivery tests |
 
 ## 7. Change traceability record
 
