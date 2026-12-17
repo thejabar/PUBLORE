@@ -100,8 +100,14 @@ The foundation phase does not lock a stack. Future stack selection must satisfy:
 
 Stack selection is recorded as open decision OD-002.
 
+## Expanded architecture
+
+The complete logical architecture, bounded-context ownership and structural source tree are maintained in the [Master Architecture](../architecture/MASTER-ARCHITECTURE.md) and [Platform Structural Tree](../architecture/PLATFORM-STRUCTURAL-TREE.md). The current file remains the concise foundation summary.
+
 ## Related documents
 
+- [Master Architecture](../architecture/MASTER-ARCHITECTURE.md)
+- [Platform Structural Tree](../architecture/PLATFORM-STRUCTURAL-TREE.md)
 - [Canonical Content Model](CANONICAL-CONTENT-MODEL.md)
 - [Transformation Architecture](TRANSFORMATION-ARCHITECTURE.md)
 - [Domain Packs](DOMAIN-PACKS.md)
