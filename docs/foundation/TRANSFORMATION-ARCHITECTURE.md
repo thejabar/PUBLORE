@@ -26,6 +26,10 @@ Output formats/channels
   (HTML, PDF, EPUB, DOCX, XML/JATS, JSON, feeds, web, archive packages)
 ```
 
+## Fidelity and traceability baseline
+
+The master architecture defines the required fidelity dimensions and the per-transformation fidelity/loss ledger. Every parser, mapping and renderer specification must trace to the [Master Requirements Catalogue](../specifications/MASTER-REQUIREMENTS-CATALOGUE.md) and [Traceability Matrix](../specifications/TRACEABILITY-MATRIX.md). A binary success flag is not sufficient evidence of a successful conversion.
+
 ## Transformation stages
 
 | Stage | Purpose | Inputs | Outputs |
@@ -134,6 +138,10 @@ Jobs must be observable and retryable when safe.
 - Enforce size/time limits.
 - Scan or isolate risky binaries as policy requires (implementation decision).
 - Log transformation actions for audit.
+
+## Expanded transformation architecture
+
+See [Master Architecture](../architecture/MASTER-ARCHITECTURE.md), [Platform Structural Tree](../architecture/PLATFORM-STRUCTURAL-TREE.md) and [Universal Feature Catalogue](../specifications/UNIVERSAL-FEATURE-CATALOGUE.md) for module IDs, transformation fidelity, semantic diff, visual diff, migration and preservation capabilities.
 
 ## Extensibility
 
