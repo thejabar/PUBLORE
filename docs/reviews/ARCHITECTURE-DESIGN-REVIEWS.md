@@ -171,7 +171,7 @@ Checks:
 - Changes include compatibility and migration analysis.
 - Public/private publication review is mandatory.
 
-**Initial assessment:** Traceability structure is defined across architecture, requirements, features and roadmap. The module catalogue identifies additional notifications and trust/safety modules which must be reconciled into the structural tree.
+**Initial assessment:** Traceability structure is defined across architecture, requirements, features and roadmap. The notifications and trust/safety modules have been added to the structural tree and traceability matrix. Other P1 gaps remain open.
 
 **Status:** Pass with required tree reconciliation.
 
@@ -179,7 +179,7 @@ Checks:
 
 | Gap ID | Gap | Priority | Required action |
 |---|---|---|---|
-| ADG-001 | Structural tree must include COM-000 notifications and TRU-000 trust/safety | P1 | Update tree and traceability IDs |
+| ADG-001 | Structural tree must include COM-000 notifications and TRU-000 trust/safety | P1 | Resolved in Platform Structural Tree v0.1 and Traceability Matrix v0.1; retain IDs in all future module planning |
 | ADG-002 | Concrete canonical schema and node type registry not yet defined | P1 | Specify schema v0.1 and migration policy |
 | ADG-003 | Representative document corpus and format capability matrix absent | P1 | Build a format fixture inventory before parser implementation |
 | ADG-004 | Stack, runtime and first deployment profile are open | P1 | Complete workload and environment assessment |
@@ -194,7 +194,7 @@ Checks:
 
 ## 13. Architecture review disposition
 
-**Disposition: Ready for owner review as a proposed architecture baseline; not approved for implementation.**
+**Disposition: Ready for owner review as a proposed architecture baseline; not approved for implementation. ADG-001 has been reconciled. Other listed P1/P2/P3 gaps remain open until their required evidence is produced.**
 
 The architecture has enough structure to conduct a formal product and architecture review. It is not yet a build-ready specification. The P1 gaps above must be resolved before implementation is considered.
 
