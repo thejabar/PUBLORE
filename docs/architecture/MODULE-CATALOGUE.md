@@ -69,6 +69,9 @@ COM-000 and TRU-000 are additional modules recommended by the architecture revie
 - TRU records moderation actions and appeals with attributable decision history.
 - FRM owns form definitions and submissions; it applies validation, data classification and retention policies before routing submissions.
 - CMM owns community interactions and audience relationships; moderation is delegated to TRU and notifications to COM.
+- WKS owns workspace and project context; it references external identity/team membership and does not create credential ownership.
+- MIG owns migration planning and execution evidence; source deletion and cutover remain separately authorised.
+- RGT controls redaction policy and authorisation; TRN performs safe transformation, and VAL verifies the disclosure artefacts.
 - MIG performs dry-run and verified migration operations; source deletion requires separate approval.
 
 ## 4. Cross-cutting services and capabilities
