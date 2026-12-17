@@ -97,6 +97,31 @@ All intelligence features are optional and must not be required for ordinary pub
 - versioned submissions linked to content and workflows
 - consent, privacy, classification, retention and export controls
 
+### Workspace and portfolio
+
+- distinguish tenant, organisation, workspace, project, case, programme and publication spaces
+- define workspace-level content, asset and workflow scope
+- reuse workspace templates and domain-specific structures
+- manage explicit, auditable cross-workspace sharing
+- archive, transfer and close workspaces under retention policy
+
+### Migration and portability
+
+- inventory source systems and document collections before migration
+- rehearse field/content mappings and run dry-runs
+- execute resumable, idempotent bulk migration
+- reconcile record counts, checksums, relationships and exceptions
+- export complete content packages for portability and exit
+- preserve source systems unless separately authorised for cutover or decommissioning
+
+### Rights, redaction and controlled disclosure
+
+- manage rights, licences, consent, embargoes and retention
+- create redacted derivatives without changing authoritative originals
+- verify hidden text, OCR, embedded media, comments, metadata and rendered output
+- block disclosure when redaction verification fails
+- preserve evidence of authorisation, verification and released artefacts
+
 ### Administration and configuration
 
 | Capability | Description | Phase |
@@ -109,6 +134,10 @@ All intelligence features are optional and must not be required for ordinary pub
 Identity/role/permission/billing administration is owned by External Identity and Commercial Platform. PUBLORE consumes authorised context.
 
 ## Domain-specific capability overlays
+
+### Global domain coverage
+
+The [Global Domain Pack Catalogue](../specifications/DOMAIN-PACK-CATALOGUE.md) identifies candidate profiles across education, research, healthcare, life sciences, finance, legal services, engineering, energy, construction, manufacturing, agriculture, logistics, technology, media, government, professional services and other sectors. These are candidate applications, not implemented or compliance-validated packs.
 
 ### Academic & Open Publishing
 
