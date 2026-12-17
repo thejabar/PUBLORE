@@ -100,6 +100,8 @@ Example: requirement TRN-003 is verified by FID tests that intentionally import 
 |---|---|
 | COM | COM-000, WFL-000, EXT-000 |
 | TRU | TRU-000, PUB-000, AUT-000, WFL-000, RGT-000 |
+| FORM | FRM-000, CORE-000, WFL-000, RGT-000 |
+| CMM | CMM-000, TRU-000, COM-000, PUB-000, AUT-000 |
 
 ## 6. Work-package traceability
 
@@ -117,6 +119,8 @@ Example: requirement TRN-003 is verified by FID tests that intentionally import 
 | WP-09 Intelligence | INT | AI, KNO | Evaluation set, provenance and human approval |
 | WP-10 Enterprise operations | OPS, OBS | OPS, SEC | Backup restore, monitoring and recovery evidence |
 | WP-11 Trust, safety and communication | TRU, COM, WFL, PUB | TRU, COM, SEC, GOV | Report-to-resolution, appeals, notification consent and delivery tests |
+| WP-12 Forms and data capture | FRM, CORE, WFL, RGT | FORM, DAT, SEC, GOV | Versioned form schema, validated submissions, retention and privacy tests |
+| WP-13 Community and audience | CMM, PUB, TRU, COM, KNO | CMM, PUB, SEC, GOV | Follows, comments, moderation, audience preference and restricted-access tests |
 
 ## 7. Change traceability record
 
