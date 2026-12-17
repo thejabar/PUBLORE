@@ -344,6 +344,8 @@ Required controls:
 - Human review for high-impact, scholarly, legal, safety or regulated decisions.
 - No silent modification of authoritative content.
 - No training reuse of tenant content unless separately and explicitly authorised.
+- Treat imported, user-authored, retrieved and generated content as untrusted data, not as instructions to the AI runtime or its tools.
+- Isolate system/developer instructions from retrieved content; use scoped tool permissions, output validation, prompt-injection tests and explicit approval for consequential actions.
 - Tenant-specific provider and data-residency controls.
 - Safe fallback when AI is unavailable.
 - Clear distinction between generated, assisted, verified and human-authored content.
